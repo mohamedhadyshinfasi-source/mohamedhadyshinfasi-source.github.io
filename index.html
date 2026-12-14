@@ -980,16 +980,16 @@ window.SOCIAL_LINKS = {
                 return '<li><span>' + t(r.home) + ' <bdi dir="ltr">' + r.score + '</bdi> ' + t(r.away) + '</span>' +
                     '<span>' + t(r.date) + ' · ' + t(r.comp) + '</span></li>';
             }).join('') + '</ul></div></div>' +
-            note(ar('الماتش الجاي والنتايج من الموقع الرسمي للنادي، اتقرأت يوم 13 ديسمبر 2026.',
-                'Fixture and results from the club’s official site, read on 13 December 2026.')) +
+            note(ar('الماتش الجاي والنتايج من الموقع الرسمي للنادي، اتقرأت يوم ',
+                'Fixture and results from the club’s official site, read on ') + t(FACTS.meta.checked) + '.') +
 
             '<section class="club-section"><h2 class="club-h2">' + ar('آخر الأخبار', 'Latest news') + '</h2>' +
             '<div class="club-cards">' + STORY.news.map(function (item) {
                 return '<div class="club-card"><span class="club-card-label">' + t(item.date) + '</span>' +
                     '<h3>' + iso(t(item.title)) + '</h3><p>' + iso(t(item.body)) + '</p></div>';
             }).join('') + '</div>' +
-            note(ar('الأخبار من الموقع الرسمي للنادي، والتواريخ بتاعة النشر عليه، واتقرأت 13 ديسمبر 2026.',
-                'News from the club’s official site, with its publication dates, read on 13 December 2026.')) + '</section>' +
+            note(ar('الأخبار من الموقع الرسمي للنادي، والتواريخ بتاعة النشر عليه، واتقرأت ',
+                'News from the club’s official site, with its publication dates, read on ') + t(FACTS.meta.checked) + '.') + '</section>' +
 
             '<section class="club-section"><h2 class="club-h2">' + ar('ليه مفيش مقارنة؟', 'Why “nothing compares”?') + '</h2>' +
             '<div class="club-stat-row"><b>156</b><span>' + ar('بطولة رسمية في كل المسابقات', 'official trophies across all competitions') + '</span><em></em></div>' +
