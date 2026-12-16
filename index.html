@@ -741,6 +741,9 @@ main{padding-bottom:26px;}
   .club-dev-name{font-size:12px !important;}
   .club-grid{grid-template-columns:1fr !important;}
 }
+.club-news-photo{width:100%;height:auto;border-radius:14px;margin-bottom:10px;display:block}
+.club-video{text-decoration:none;color:inherit}
+.club-video h3{color:#D10A20}
 </style>
 </head>
 <body>
@@ -995,11 +998,19 @@ window.SOCIAL_LINKS = {
 
             '<section class="club-section"><h2 class="club-h2">' + ar('آخر الأخبار', 'Latest news') + '</h2>' +
             '<div class="club-cards">' + STORY.news.map(function (item) {
-                return '<div class="club-card"><span class="club-card-label">' + t(item.date) + '</span>' +
+                return '<div class="club-card">' + (item.image ? '<img class="club-news-photo" src="' + item.image + '" alt="" loading="lazy">' : '') + '<span class="club-card-label">' + t(item.date) + '</span>' +
                     '<h3>' + iso(t(item.title)) + '</h3><p>' + iso(t(item.body)) + '</p></div>';
             }).join('') + '</div>' +
             note(ar('الأخبار من الموقع الرسمي للنادي ومن مواقع رياضية معروفة، والتواريخ بتاعة النشر، واتقرأت ',
                 'News from the club’s official site and known sports outlets, with publication dates, read on ') + t(FACTS.meta.checked) + '.') + '</section>' +
+
+            ((STORY.videos && STORY.videos.length) ?
+            '<section class="club-section"><h2 class="club-h2">' + ar('فيديوهات', 'Videos') + '</h2>' +
+            '<div class="club-cards">' + STORY.videos.map(function (item) {
+                return '<a class="club-card club-video" href="' + item.url + '" target="_blank" rel="noopener">' +
+                    '<span class="club-card-label">' + t(item.date) + '</span>' +
+                    '<h3>' + iso(t(item.title)) + '</h3></a>';
+            }).join('') + '</div></section>' : '') +
 
             '<section class="club-section"><h2 class="club-h2">' + ar('ليه مفيش مقارنة؟', 'Why “nothing compares”?') + '</h2>' +
             '<div class="club-stat-row"><b>156</b><span>' + ar('بطولة رسمية في كل المسابقات', 'official trophies across all competitions') + '</span><em></em></div>' +
