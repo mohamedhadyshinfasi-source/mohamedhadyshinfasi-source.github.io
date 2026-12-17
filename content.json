@@ -301,8 +301,8 @@
     ],
     "meta": {
       "checked": {
-        "ar": "16 ديسمبر 2026",
-        "en": "16 December 2026"
+        "ar": "17 ديسمبر 2026",
+        "en": "17 December 2026"
       },
       "founded": "1907"
     },
@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "17 ديسمبر 2026",
+          "en": "17 December 2026"
+        },
+        "title": {
+          "ar": "السيسي يطمئن على حالة الخطيب ويوجه بتقديم الرعاية",
+          "en": "El Sisi checks on El Khatib and directs that he gets the care he needs"
+        },
+        "body": {
+          "ar": "الرئيس عبد الفتاح السيسي اطمن على الحالة الصحية لمحمود الخطيب، رئيس النادي، وتمنى له الشفاء العاجل، ووجّه وزير الصحة يتابع حالته ويوفر له كل الرعاية الطبية اللازمة.",
+          "en": "President Abdel Fattah El Sisi checked on the health of club president Mahmoud El Khatib, wished him a speedy recovery, and directed the health minister to follow his condition and provide all the medical care he needs."
+        }
+      },
+      {
+        "date": {
           "ar": "17 ديسمبر 2026، 3:40 ص",
           "en": "17 December 2026, 3:40 AM"
         },
@@ -948,7 +962,7 @@
           "ar": "حطّت بعثة نادي الرجاء الرياضي الرحال بالعاصمة المصرية القاهرة، اليوم الأربعاء 16 ديسمبر 2026، وذلك تأهباً لخوض المواجهة القوية التي ستجمعه بمضيفه الأهلي المصري ضمن منافسات كأس الكونفدرالية الإفريقية.\n​وكانت بعثة الفريق الأخضر قد غادرت مطار محمد الخامس الدولي بالدار البيضاء صباح اليوم عبر رحلة جوية مباشرة صوب الديار المصرية، للدخول في المرحلة الختامية من الإعداد لهذا الموعد القاري المرتقب، المقرر إجراؤه يوم الأحد 20 ديسمبر 2026 على أرضية ملعب القاهرة الدولي، لحساب الجولة الثالثة من دور المجموعات، انطلاقاً من الساعة الخامسة مساءً بالتوقيت المغربي.\n​وبرمج الطاقم التقني للرجاء، بقيادة المدرب عبد الكريم الجيناني، أول حصة تدريبية للفريق في القاهرة صباح غد الخميس، على أن تتواصل الحصص الإعدادية خلال الأيام المقبلة لوضع اللمسات الأخيرة، مستفيداً من الأجواء الإيجابية التي ترافق الرحلة بعد استعادة عدد من ركائز المجموعة، في وقت يطمح فيه «النسور الخضر» إلى العودة بنتيجة إيجابية تعزز حظوظهم في المنافسة على إحدى بطاقتي التأهل إلى الدور الموالي.",
           "en": "حطّت بعثة نادي الرجاء الرياضي الرحال بالعاصمة المصرية القاهرة، اليوم الأربعاء 16 ديسمبر 2026، وذلك تأهباً لخوض المواجهة القوية التي ستجمعه بمضيفه الأهلي المصري ضمن منافسات كأس الكونفدرالية الإفريقية.\n​وكانت بعثة الفريق الأخضر قد غادرت مطار محمد الخامس الدولي بالدار البيضاء صباح اليوم عبر رحلة جوية مباشرة صوب الديار المصرية، للدخول في المرحلة الختامية من الإعداد لهذا الموعد القاري المرتقب، المقرر إجراؤه يوم الأحد 20 ديسمبر 2026 على أرضية ملعب القاهرة الدولي، لحساب الجولة الثالثة من دور المجموعات، انطلاقاً من الساعة الخامسة مساءً بالتوقيت المغربي.\n​وبرمج الطاقم التقني للرجاء، بقيادة المدرب عبد الكريم الجيناني، أول حصة تدريبية للفريق في القاهرة صباح غد الخميس، على أن تتواصل الحصص الإعدادية خلال الأيام المقبلة لوضع اللمسات الأخيرة، مستفيداً من الأجواء الإيجابية التي ترافق الرحلة بعد استعادة عدد من ركائز المجموعة، في وقت يطمح فيه «النسور الخضر» إلى العودة بنتيجة إيجابية تعزز حظوظهم في المنافسة على إحدى بطاقتي التأهل إلى الدور الموالي."
         },
-        "image": "img\/image-1797471536485.jpg"
+        "image": "img/image-1797471536485.jpg"
       },
       {
         "date": {
@@ -962,6 +976,20 @@
         "body": {
           "ar": "كشف  الإعلامي أحمد شوبير حقيقة دخول النادي الأهلي في مفاوضات مؤخرًا للتعاقد مع مصطفى  محمد نجم الزمالك السابق في الميركاتو الشتوي.\n\nوقال  شوبير، عبر برنامجه الإذاعي، إن الأهلي لم يدخل في أي مفاوضات رسمية مع مصطفى  محمد، مؤكدًا أن معلوماته تشير إلى أن النادي لم يكن يرغب في التعاقد مع اللاعب  خلال آخر عامين أو أكثر.\n\nوأضاف:  \"قصة ضم الأهلي لاعبين من الزمالك بقت شبه مستحيلة، إلا إذا كان فيه لاعب كسر  الدنيا\".\n\n\nوأنهى  شوبير حديثه مشددًا على نفي مسؤولي بيراميدز القاطع لوجود أي محادثات أو تحركات  رسمية لضم مصطفى محمد، واضعًا بذلك حدًا للشائعات والتكهنات التي ترددت مؤخرًا حول  اقتراب اللاعب من ارتداء قميص الفريق السماوي في المرحلة المقبلة.",
           "en": "Media personality Ahmed Shobair revealed that Al Ahly recently entered into negotiations to sign Mustafa Mohamed, the former Zamalek star, during the winter transfer window. Shobeir stated on his radio program that Al-Ahly has not engaged in any formal negotiations with Mostafa Mohamed, affirming that his information indicates the club has not been interested in signing the player for the past two years or more. He added: \"The prospect of Al Ahly signing players from Zamalek has become nearly impossible, unless there is a player who is exceptionally outstanding.\" Shobeir concluded his remarks by emphasizing Pyramids FC officials' categorical denial of any official discussions or actions regarding the signing of Mostafa Mohamed, thereby putting an end to recent rumors and speculations about the player's imminent move to the team. Sky blue in the next phase."
+        }
+      },
+      {
+        "date": {
+          "ar": "16 ديسمبر 2026",
+          "en": "16 December 2026"
+        },
+        "title": {
+          "ar": "الأهلي: الخطيب غادر الإفاقة وانتقل للعناية المركزة",
+          "en": "Al Ahly: El Khatib leaves recovery and moves to intensive care"
+        },
+        "body": {
+          "ar": "النادي أعلن مساء الأربعاء إن الكابتن محمود الخطيب غادر غرفة الإفاقة وانتقل إلى العناية المركزة بعد الجراحة اللي عملها في ألمانيا، وطلب من الجماهير الدعاء له.",
+          "en": "On Wednesday evening the club announced that Mahmoud El Khatib left the recovery room and moved to intensive care after his surgery in Germany, and asked fans to keep him in their prayers."
         }
       },
       {
@@ -1140,7 +1168,7 @@
     ],
     "sections": [
       {
-        "path": "\/story",
+        "path": "/story",
         "title": {
           "ar": "الحكاية",
           "en": "The story"
@@ -1151,7 +1179,7 @@
         }
       },
       {
-        "path": "\/crest",
+        "path": "/crest",
         "title": {
           "ar": "الشعار",
           "en": "The crest"
@@ -1162,7 +1190,7 @@
         }
       },
       {
-        "path": "\/trophies",
+        "path": "/trophies",
         "title": {
           "ar": "البطولات",
           "en": "Trophies"
@@ -1173,7 +1201,7 @@
         }
       },
       {
-        "path": "\/derby",
+        "path": "/derby",
         "title": {
           "ar": "القمة",
           "en": "The derby"
@@ -1184,7 +1212,7 @@
         }
       },
       {
-        "path": "\/records",
+        "path": "/records",
         "title": {
           "ar": "الأرقام",
           "en": "Records"
@@ -1195,7 +1223,7 @@
         }
       },
       {
-        "path": "\/legends",
+        "path": "/legends",
         "title": {
           "ar": "الأساطير",
           "en": "Legends"
@@ -1206,7 +1234,7 @@
         }
       },
       {
-        "path": "\/generations",
+        "path": "/generations",
         "title": {
           "ar": "الأجيال",
           "en": "Generations"
@@ -1217,7 +1245,7 @@
         }
       },
       {
-        "path": "\/xi",
+        "path": "/xi",
         "title": {
           "ar": "التشكيلة المثالية",
           "en": "Your ideal XI"
@@ -1228,7 +1256,7 @@
         }
       },
       {
-        "path": "\/moments",
+        "path": "/moments",
         "title": {
           "ar": "لحظات",
           "en": "Moments"
@@ -1239,7 +1267,7 @@
         }
       },
       {
-        "path": "\/photos",
+        "path": "/photos",
         "title": {
           "ar": "الصور",
           "en": "Photos"
@@ -1250,7 +1278,7 @@
         }
       },
       {
-        "path": "\/chants",
+        "path": "/chants",
         "title": {
           "ar": "الأهازيج",
           "en": "Chants"
@@ -1261,7 +1289,7 @@
         }
       },
       {
-        "path": "\/poll",
+        "path": "/poll",
         "title": {
           "ar": "تصويت",
           "en": "Poll"
@@ -1273,8 +1301,8 @@
       }
     ],
     "sources": {
-      "ar": "الأرقام والبطلات من الموقع الرسمي للنادي الأهلي (صفحة البطولات والأخبار)، وتواريخ التأسيس من سجل النادي، وأرقام القمة من إحصاء يلا سكور حتى قمة 11 أكتوبر 2026، وقائمة الهدافين من النهار الرياضي (سبتمبر 2024). نتيجة المباراة وموعد المباراة الجاية من الموقع الرسمي للنادي الأهلي (صفحة الأخبار) ومن FilGoal. الصور من ويكيميديا كومنز برخصها المذكورة. خبر جراحة الخطيب من اليوم السابع والجزيرة والعربية، وخبر حضور الجماهير من يلا كورة. اتقرأ كله يوم 16 ديسمبر 2026.",
-      "en": "Trophies and news come from Al Ahly’s official site; founding dates from the club’s own history; derby figures from Yalla Score’s tally up to the 11 October 2026 derby; the scorers list from Al Nahar (September 2024). The match result and the next fixture come from Al Ahly’s official site (news) and FilGoal. Photos from Wikimedia Commons under the licences credited. The surgery report comes from Youm7, Al Jazeera and Al Arabiya, and the crowd figure from Yallakora. Everything was read on 16 December 2026."
+      "ar": "الأرقام والبطلات من الموقع الرسمي للنادي الأهلي (صفحة البطولات والأخبار)، وتواريخ التأسيس من سجل النادي، وأرقام القمة من إحصاء يلا سكور حتى قمة 11 أكتوبر 2026، وقائمة الهدافين من النهار الرياضي (سبتمبر 2024). نتيجة المباراة وموعد المباراة الجاية من الموقع الرسمي للنادي الأهلي (صفحة الأخبار) ومن FilGoal. الصور من ويكيميديا كومنز برخصها المذكورة. خبر جراحة الخطيب من اليوم السابع والجزيرة والعربية، وخبر حضور الجماهير من يلا كورة، وخبر العناية المركزة من بيان النادي، وخبر اطمئنان الرئيس من بيان رئاسة الجمهورية. اتقرأ كله يوم 17 ديسمبر 2026.",
+      "en": "Trophies and news come from Al Ahly’s official site; founding dates from the club’s own history; derby figures from Yalla Score’s tally up to the 11 October 2026 derby; the scorers list from Al Nahar (September 2024). The match result and the next fixture come from Al Ahly’s official site (news) and FilGoal. Photos from Wikimedia Commons under the licences credited. The surgery report comes from Youm7, Al Jazeera and Al Arabiya, and the crowd figure from Yallakora; the intensive care update from the club’s statement and the president’s message from the presidency’s statement. Everything was read on 17 December 2026."
     },
     "storyBlocks": [
       {
@@ -1545,8 +1573,8 @@
         "years": "2004–2013",
         "photo": "aboutrika",
         "photoCredit": {
-          "ar": "صورة: إسلام أمين \/ ويكيميديا كومنز، رخصة CC BY-SA 3.0",
-          "en": "Photo: Eslam Amin \/ Wikimedia Commons, CC BY-SA 3.0"
+          "ar": "صورة: إسلام أمين / ويكيميديا كومنز، رخصة CC BY-SA 3.0",
+          "en": "Photo: Eslam Amin / Wikimedia Commons, CC BY-SA 3.0"
         },
         "stats": [
           {
@@ -1604,8 +1632,8 @@
         "years": "1984–1990 و1992–1999",
         "photo": "hassan",
         "photoCredit": {
-          "ar": "صورة: قناة الأهلي \/ ويكيميديا كومنز، رخصة CC BY 3.0",
-          "en": "Photo: Al Ahly TV \/ Wikimedia Commons, CC BY 3.0"
+          "ar": "صورة: قناة الأهلي / ويكيميديا كومنز، رخصة CC BY 3.0",
+          "en": "Photo: Al Ahly TV / Wikimedia Commons, CC BY 3.0"
         },
         "stats": [
           {
@@ -1663,8 +1691,8 @@
         "years": "2003–2018",
         "photo": "meteb",
         "photoCredit": {
-          "ar": "صورة: قناة الأهلي \/ ويكيميديا كومنز، رخصة CC BY 3.0",
-          "en": "Photo: Al Ahly TV \/ Wikimedia Commons, CC BY 3.0"
+          "ar": "صورة: قناة الأهلي / ويكيميديا كومنز، رخصة CC BY 3.0",
+          "en": "Photo: Al Ahly TV / Wikimedia Commons, CC BY 3.0"
         },
         "stats": [
           {
@@ -1722,8 +1750,8 @@
         "years": "2003–2020",
         "photo": "ashour",
         "photoCredit": {
-          "ar": "صورة: مصطفى النعيمي \/ ويكيميديا كومنز، رخصة CC BY 2.0",
-          "en": "Photo: mustapha_ennaimi \/ Wikimedia Commons, CC BY 2.0"
+          "ar": "صورة: مصطفى النعيمي / ويكيميديا كومنز، رخصة CC BY 2.0",
+          "en": "Photo: mustapha_ennaimi / Wikimedia Commons, CC BY 2.0"
         },
         "stats": [
           {
