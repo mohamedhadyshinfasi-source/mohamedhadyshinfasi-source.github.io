@@ -1469,6 +1469,43 @@ window.SOCIAL_LINKS = {
         window.scrollTo(0, 0);
     });
 
+    // ---- live content: re-read content.json every minute and redraw in place
+    (function liveContent() {
+        if (!window.fetch) return;
+        var every = 60000, failures = 0, timer = null;
+        function schedule() {
+            timer = setTimeout(tick, failures > 2 ? every * 4 : every);
+        }
+        function tick() {
+            fetch('content.json', { cache: 'no-cache' })
+                .then(function (response) { return response.ok ? response.text() : null; })
+                .then(function (text) {
+                    if (!text) { failures++; return; }
+                    failures = 0;
+                    var next;
+                    try { next = JSON.parse(text); } catch (error) { return; }
+                    if (!next || !next.facts || !next.stories) return;
+                    if (JSON.stringify(next) === JSON.stringify(D)) return;
+                    D = next;
+                    FACTS = D.facts;
+                    STORY = D.stories;
+                    LEGENDS = D.legends.legends;
+                    var y = window.scrollY || 0;
+                    render();
+                    window.scrollTo(0, y);
+                })
+                .catch(function () { failures++; })
+                .then(function () { schedule(); });
+        }
+        document.addEventListener('visibilitychange', function () {
+            if (document.visibilityState === 'visible') {
+                clearTimeout(timer);
+                tick();
+            }
+        });
+        schedule();
+    })();
+
     applySocialLinks();
     render();
 })();
