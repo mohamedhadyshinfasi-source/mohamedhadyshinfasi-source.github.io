@@ -743,7 +743,8 @@ main{padding-bottom:26px;}
 }
 .club-download{margin:10px 0 0}
 .club-download a{display:inline-block;background:#D10A20;color:#fff;text-decoration:none;border-radius:12px;padding:9px 16px;font-size:13px}
-.club-news-photo{width:100%;height:auto;border-radius:14px;margin-bottom:10px;display:block}
+.club-news-photo{width:100%;height:auto;border-radius:14px;margin:8px 0 10px;display:block}
+.club-news-title{font-weight:800;color:#1A1416;margin:6px 0 4px;font-size:17px}
 .club-video{text-decoration:none;color:inherit}
 .club-video h3{color:#D10A20}
 </style>
@@ -1001,8 +1002,11 @@ window.SOCIAL_LINKS = {
 
             '<section class="club-section"><h2 class="club-h2">' + ar('آخر الأخبار', 'Latest news') + '</h2>' +
             '<div class="club-cards">' + STORY.news.map(function (item) {
-                return '<div class="club-card">' + (item.image ? '<img class="club-news-photo" src="' + item.image + '" alt="" loading="lazy">' : '') + '<span class="club-card-label">' + t(item.date) + '</span>' +
-                    '<h3>' + iso(t(item.title)) + '</h3><p>' + iso(t(item.body)) + '</p></div>';
+                return '<div class="club-card">' +
+                    '<h3 class="club-news-title">' + iso(t(item.title)) + '</h3>' +
+                    '<span class="club-card-label">' + t(item.date) + '</span>' +
+                    (item.image ? '<img class="club-news-photo" src="' + item.image + '" alt="" loading="lazy">' : '') +
+                    '<p>' + iso(t(item.body)) + '</p></div>';
             }).join('') + '</div>' +
             note(ar('الأخبار من الموقع الرسمي للنادي ومن مواقع رياضية معروفة، والتواريخ بتاعة النشر، واتقرأت ',
                 'News from the club’s official site and known sports outlets, with publication dates, read on ') + t(FACTS.meta.checked) + '.') + '</section>' +
