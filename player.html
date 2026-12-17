@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>فيديو</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #000; overflow: hidden; }
+  #player { position: absolute; inset: 0; }
+  #note { position: absolute; inset: 0; display: none; color: #fff; font: 14px system-ui, sans-serif;
+          align-items: center; justify-content: center; text-align: center; padding: 16px; }
+</style>
+</head>
+<body>
+<div id="player"></div>
+<div id="note"></div>
+<script>
+  var params = new URLSearchParams(location.search);
+  var id = (params.get('id') || '').trim();
+  var ready = false;
+
+  function tell(code) {
+    try { Android.onPlayerError(code); } catch (e) {}
+  }
+
+  if (!/^[A-Za-z0-9_-]{11}$/.test(id)) {
+    tell(-3);
+  } else {
+    var tag = document.createElement('script');
+    tag.src = 'https://www.youtube.com/iframe_api';
+    tag.onerror = function () { tell(-1); };
+    document.head.appendChild(tag);
+  }
+
+  function onYouTubeIframeAPIReady() {
+    ready = true;
+    try {
+      new YT.Player('player', {
+        width: '100%',
+        height: '100%',
+        videoId: id,
+        playerVars: { playsinline: 1, rel: 0, modestbranding: 1, origin: location.origin },
+        events: {
+          onReady: function (event) { event.target.playVideo(); },
+          onError: function (event) { tell(event.data); }
+        }
+      });
+    } catch (e) {
+      tell(-2);
+    }
+  }
+
+  setTimeout(function () { if (!ready) { tell(-1); } }, 9000);
+</script>
+</body>
+</html>
