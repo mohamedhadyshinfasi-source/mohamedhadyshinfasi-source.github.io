@@ -1469,12 +1469,12 @@ window.SOCIAL_LINKS = {
         window.scrollTo(0, 0);
     });
 
-    // ---- live content: re-read content.json every minute and redraw in place
+    // ---- live content: re-read content.json every 10 seconds and redraw in place
     (function liveContent() {
         if (!window.fetch) return;
-        var every = 60000, failures = 0, timer = null;
+        var every = 10000, failures = 0, timer = null;
         function schedule() {
-            timer = setTimeout(tick, failures > 2 ? every * 4 : every);
+            timer = setTimeout(tick, Math.min(300000, failures > 2 ? every * Math.pow(4, failures - 2) : every));
         }
         function tick() {
             fetch('content.json', { cache: 'no-cache' })
