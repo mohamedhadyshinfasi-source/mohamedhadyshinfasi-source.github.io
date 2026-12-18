@@ -301,8 +301,8 @@
     ],
     "meta": {
       "checked": {
-        "ar": "17 ديسمبر 2026",
-        "en": "17 December 2026"
+        "ar": "18 ديسمبر 2026",
+        "en": "18 December 2026"
       },
       "founded": "1907"
     },
@@ -941,6 +941,20 @@
           "en": "17 December 2026"
         },
         "title": {
+          "ar": "اللجنة الطبية: حالة الخطيب مطمئنة وهيفضل في العناية 3 أيام",
+          "en": "Medical committee: El Khatib's condition is reassuring and he stays in intensive care three more days"
+        },
+        "body": {
+          "ar": "د. محمد شوقي، رئيس اللجنة الطبية بالنادي، قال إن حالة محمود الخطيب مطمئنة وبيتكلم بشكل كويس، وإن الأطباء مددوا بقاءه في العناية المركزة 3 أيام زيادة للاطمئنان، ونتيجة تحليل العينة مش هتظهر قبل الأسبوع الجاي.",
+          "en": "Dr Mohamed Shawky, head of the club’s medical committee, said Mahmoud El Khatib’s condition is reassuring and he is speaking well, that doctors extended his stay in intensive care by three days as a precaution, and that the biopsy result will not be ready before next week."
+        }
+      },
+      {
+        "date": {
+          "ar": "17 ديسمبر 2026",
+          "en": "17 December 2026"
+        },
+        "title": {
           "ar": "السيسي يطمئن على حالة الخطيب ويوجه بتقديم الرعاية",
           "en": "El Sisi checks on El Khatib and directs that he gets the care he needs"
         },
@@ -962,7 +976,7 @@
           "ar": "حطّت بعثة نادي الرجاء الرياضي الرحال بالعاصمة المصرية القاهرة، اليوم الأربعاء 16 ديسمبر 2026، وذلك تأهباً لخوض المواجهة القوية التي ستجمعه بمضيفه الأهلي المصري ضمن منافسات كأس الكونفدرالية الإفريقية.\n​وكانت بعثة الفريق الأخضر قد غادرت مطار محمد الخامس الدولي بالدار البيضاء صباح اليوم عبر رحلة جوية مباشرة صوب الديار المصرية، للدخول في المرحلة الختامية من الإعداد لهذا الموعد القاري المرتقب، المقرر إجراؤه يوم الأحد 20 ديسمبر 2026 على أرضية ملعب القاهرة الدولي، لحساب الجولة الثالثة من دور المجموعات، انطلاقاً من الساعة الخامسة مساءً بالتوقيت المغربي.\n​وبرمج الطاقم التقني للرجاء، بقيادة المدرب عبد الكريم الجيناني، أول حصة تدريبية للفريق في القاهرة صباح غد الخميس، على أن تتواصل الحصص الإعدادية خلال الأيام المقبلة لوضع اللمسات الأخيرة، مستفيداً من الأجواء الإيجابية التي ترافق الرحلة بعد استعادة عدد من ركائز المجموعة، في وقت يطمح فيه «النسور الخضر» إلى العودة بنتيجة إيجابية تعزز حظوظهم في المنافسة على إحدى بطاقتي التأهل إلى الدور الموالي.",
           "en": "حطّت بعثة نادي الرجاء الرياضي الرحال بالعاصمة المصرية القاهرة، اليوم الأربعاء 16 ديسمبر 2026، وذلك تأهباً لخوض المواجهة القوية التي ستجمعه بمضيفه الأهلي المصري ضمن منافسات كأس الكونفدرالية الإفريقية.\n​وكانت بعثة الفريق الأخضر قد غادرت مطار محمد الخامس الدولي بالدار البيضاء صباح اليوم عبر رحلة جوية مباشرة صوب الديار المصرية، للدخول في المرحلة الختامية من الإعداد لهذا الموعد القاري المرتقب، المقرر إجراؤه يوم الأحد 20 ديسمبر 2026 على أرضية ملعب القاهرة الدولي، لحساب الجولة الثالثة من دور المجموعات، انطلاقاً من الساعة الخامسة مساءً بالتوقيت المغربي.\n​وبرمج الطاقم التقني للرجاء، بقيادة المدرب عبد الكريم الجيناني، أول حصة تدريبية للفريق في القاهرة صباح غد الخميس، على أن تتواصل الحصص الإعدادية خلال الأيام المقبلة لوضع اللمسات الأخيرة، مستفيداً من الأجواء الإيجابية التي ترافق الرحلة بعد استعادة عدد من ركائز المجموعة، في وقت يطمح فيه «النسور الخضر» إلى العودة بنتيجة إيجابية تعزز حظوظهم في المنافسة على إحدى بطاقتي التأهل إلى الدور الموالي."
         },
-        "image": "img\/image-1797471536485.jpg"
+        "image": "img/image-1797471536485.jpg"
       },
       {
         "date": {
@@ -1168,7 +1182,7 @@
     ],
     "sections": [
       {
-        "path": "\/story",
+        "path": "/story",
         "title": {
           "ar": "الحكاية",
           "en": "The story"
@@ -1179,7 +1193,7 @@
         }
       },
       {
-        "path": "\/crest",
+        "path": "/crest",
         "title": {
           "ar": "الشعار",
           "en": "The crest"
@@ -1190,7 +1204,7 @@
         }
       },
       {
-        "path": "\/trophies",
+        "path": "/trophies",
         "title": {
           "ar": "البطولات",
           "en": "Trophies"
@@ -1201,7 +1215,7 @@
         }
       },
       {
-        "path": "\/derby",
+        "path": "/derby",
         "title": {
           "ar": "القمة",
           "en": "The derby"
@@ -1212,7 +1226,7 @@
         }
       },
       {
-        "path": "\/records",
+        "path": "/records",
         "title": {
           "ar": "الأرقام",
           "en": "Records"
@@ -1223,7 +1237,7 @@
         }
       },
       {
-        "path": "\/legends",
+        "path": "/legends",
         "title": {
           "ar": "الأساطير",
           "en": "Legends"
@@ -1234,7 +1248,7 @@
         }
       },
       {
-        "path": "\/generations",
+        "path": "/generations",
         "title": {
           "ar": "الأجيال",
           "en": "Generations"
@@ -1245,7 +1259,7 @@
         }
       },
       {
-        "path": "\/xi",
+        "path": "/xi",
         "title": {
           "ar": "التشكيلة المثالية",
           "en": "Your ideal XI"
@@ -1256,7 +1270,7 @@
         }
       },
       {
-        "path": "\/moments",
+        "path": "/moments",
         "title": {
           "ar": "لحظات",
           "en": "Moments"
@@ -1267,7 +1281,7 @@
         }
       },
       {
-        "path": "\/photos",
+        "path": "/photos",
         "title": {
           "ar": "الصور",
           "en": "Photos"
@@ -1278,7 +1292,7 @@
         }
       },
       {
-        "path": "\/chants",
+        "path": "/chants",
         "title": {
           "ar": "الأهازيج",
           "en": "Chants"
@@ -1289,7 +1303,7 @@
         }
       },
       {
-        "path": "\/poll",
+        "path": "/poll",
         "title": {
           "ar": "تصويت",
           "en": "Poll"
@@ -1301,8 +1315,8 @@
       }
     ],
     "sources": {
-      "ar": "الأرقام والبطلات من الموقع الرسمي للنادي الأهلي (صفحة البطولات والأخبار)، وتواريخ التأسيس من سجل النادي، وأرقام القمة من إحصاء يلا سكور حتى قمة 11 أكتوبر 2026، وقائمة الهدافين من النهار الرياضي (سبتمبر 2024). نتيجة المباراة وموعد المباراة الجاية من الموقع الرسمي للنادي الأهلي (صفحة الأخبار) ومن FilGoal. الصور من ويكيميديا كومنز برخصها المذكورة. خبر جراحة الخطيب من اليوم السابع والجزيرة والعربية، وخبر حضور الجماهير من يلا كورة، وخبر العناية المركزة من بيان النادي، وخبر اطمئنان الرئيس من بيان رئاسة الجمهورية. اتقرأ كله يوم 17 ديسمبر 2026.",
-      "en": "Trophies and news come from Al Ahly’s official site; founding dates from the club’s own history; derby figures from Yalla Score’s tally up to the 11 October 2026 derby; the scorers list from Al Nahar (September 2024). The match result and the next fixture come from Al Ahly’s official site (news) and FilGoal. Photos from Wikimedia Commons under the licences credited. The surgery report comes from Youm7, Al Jazeera and Al Arabiya, and the crowd figure from Yallakora; the intensive care update from the club’s statement and the president’s message from the presidency’s statement. Everything was read on 17 December 2026."
+      "ar": "الأرقام والبطلات من الموقع الرسمي للنادي الأهلي (صفحة البطولات والأخبار)، وتواريخ التأسيس من سجل النادي، وأرقام القمة من إحصاء يلا سكور حتى قمة 11 أكتوبر 2026، وقائمة الهدافين من النهار الرياضي (سبتمبر 2024). نتيجة المباراة وموعد المباراة الجاية من الموقع الرسمي للنادي الأهلي (صفحة الأخبار) ومن FilGoal. الصور من ويكيميديا كومنز برخصها المذكورة. خبر جراحة الخطيب من اليوم السابع والجزيرة والعربية، وخبر حضور الجماهير من يلا كورة، وخبر العناية المركزة من بيان النادي، وخبر اطمئنان الرئيس من بيان رئاسة الجمهورية، وتصريحات اللجنة الطبية من المصري اليوم والجمهورية. اتقرأ كله يوم 18 ديسمبر 2026.",
+      "en": "Trophies and news come from Al Ahly’s official site; founding dates from the club’s own history; derby figures from Yalla Score’s tally up to the 11 October 2026 derby; the scorers list from Al Nahar (September 2024). The match result and the next fixture come from Al Ahly’s official site (news) and FilGoal. Photos from Wikimedia Commons under the licences credited. The surgery report comes from Youm7, Al Jazeera and Al Arabiya, and the crowd figure from Yallakora; the intensive care update from the club’s statement and the president’s message from the presidency’s statement, and the medical committee’s update from Almasryalyoum and Gomhuria. Everything was read on 18 December 2026."
     },
     "storyBlocks": [
       {
@@ -1593,8 +1607,8 @@
         "years": "2004–2013",
         "photo": "aboutrika",
         "photoCredit": {
-          "ar": "صورة: إسلام أمين \/ ويكيميديا كومنز، رخصة CC BY-SA 3.0",
-          "en": "Photo: Eslam Amin \/ Wikimedia Commons, CC BY-SA 3.0"
+          "ar": "صورة: إسلام أمين / ويكيميديا كومنز، رخصة CC BY-SA 3.0",
+          "en": "Photo: Eslam Amin / Wikimedia Commons, CC BY-SA 3.0"
         },
         "stats": [
           {
@@ -1652,8 +1666,8 @@
         "years": "1984–1990 و1992–1999",
         "photo": "hassan",
         "photoCredit": {
-          "ar": "صورة: قناة الأهلي \/ ويكيميديا كومنز، رخصة CC BY 3.0",
-          "en": "Photo: Al Ahly TV \/ Wikimedia Commons, CC BY 3.0"
+          "ar": "صورة: قناة الأهلي / ويكيميديا كومنز، رخصة CC BY 3.0",
+          "en": "Photo: Al Ahly TV / Wikimedia Commons, CC BY 3.0"
         },
         "stats": [
           {
@@ -1711,8 +1725,8 @@
         "years": "2003–2018",
         "photo": "meteb",
         "photoCredit": {
-          "ar": "صورة: قناة الأهلي \/ ويكيميديا كومنز، رخصة CC BY 3.0",
-          "en": "Photo: Al Ahly TV \/ Wikimedia Commons, CC BY 3.0"
+          "ar": "صورة: قناة الأهلي / ويكيميديا كومنز، رخصة CC BY 3.0",
+          "en": "Photo: Al Ahly TV / Wikimedia Commons, CC BY 3.0"
         },
         "stats": [
           {
@@ -1770,8 +1784,8 @@
         "years": "2003–2020",
         "photo": "ashour",
         "photoCredit": {
-          "ar": "صورة: مصطفى النعيمي \/ ويكيميديا كومنز، رخصة CC BY 2.0",
-          "en": "Photo: mustapha_ennaimi \/ Wikimedia Commons, CC BY 2.0"
+          "ar": "صورة: مصطفى النعيمي / ويكيميديا كومنز، رخصة CC BY 2.0",
+          "en": "Photo: mustapha_ennaimi / Wikimedia Commons, CC BY 2.0"
         },
         "stats": [
           {
