@@ -302,7 +302,7 @@ html[data-club-night='1'] .club-page-head, html[data-club-night='1'] .club-foote
     position: relative; z-index: 1;
 }
 .club-hero-stats div {
-    background: rgba(0,0,0,.16); border: 1px solid rgba(255,255,255,.16); border-radius: 14px;
+    background: rgba(0,0,0,.34); border: 1px solid rgba(255,255,255,.22); border-radius: 14px;
     padding: 10px 12px;
 }
 .club-hero-stats b { display: block; font-family: var(--club-font-display); font-size: 26px; line-height: 1.1; font-weight: 900; }
@@ -748,6 +748,27 @@ main{padding-bottom:26px;}
 .club-news-title{font-weight:800;color:#1A1416;margin:6px 0 4px;font-size:17px}
 .club-video{text-decoration:none;color:inherit}
 .club-video h3{color:#D10A20}
+
+/* home: his banner is the club card's background, the card's own text sits over it */
+.club-hero-banner{
+  background:linear-gradient(180deg,rgba(0,0,0,.42) 0%,rgba(0,0,0,.34) 30%,rgba(0,0,0,.88) 100%),
+    url('img/fans74.jpg') !important;
+  background-size:cover,cover !important;
+  background-position:center,center !important;
+  background-repeat:no-repeat,no-repeat !important;
+  box-shadow:0 10px 26px rgba(0,0,0,.28) !important;
+}
+.club-hero-banner .club-hero-kicker{color:var(--app-gold-on-red) !important;}
+.club-hero-banner .club-hero-kicker i{background:var(--app-gold-on-red) !important;}
+.club-hero-banner h1,.club-hero-banner p{color:#fff !important;font-weight:900 !important;text-shadow:0 2px 14px rgba(0,0,0,.55) !important;}
+.club-hero-banner p{font-weight:400 !important;}
+.club-hero-banner .club-hero-stats div{background:rgba(0,0,0,.46) !important;border-color:rgba(255,255,255,.22) !important;}
+.club-hero-banner .club-hero-stats b,.club-hero-banner .club-hero-stats span{color:#fff !important;}
+.club-fans-link{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0 2px;
+  padding:12px 14px;border-radius:16px;background:#fff;border:1px solid var(--app-line);text-decoration:none;}
+.club-fans-link b{display:block;font-size:14px;color:var(--app-ink);}
+.club-fans-link span span{display:block;font-size:11px;color:var(--app-muted);margin-top:2px;}
+.club-fans-link em{font-style:normal;font-size:12px;color:var(--app-red);white-space:nowrap;}
 </style>
 </head>
 <body>
@@ -947,7 +968,11 @@ window.SOCIAL_LINKS = {
 
     PAGES['/'] = function () {
         var next = STORY.nextMatch;
-        return '<section class="club-hero">' +
+        var fansStory = STORY.fans || null;
+        var fansTitle = fansStory && fansStory.title
+            ? t(fansStory.title)
+            : ar('حكاية جمهور الأهلي', 'The story of the fans');
+        return '<section class="club-hero club-hero-banner">' +
             '<span class="club-hero-crest" aria-hidden="true"><b>أهلي</b><small>1907</small></span>' +
             '<span class="club-hero-kicker"><i></i>' + ar('النادي الأهلي · من 1907', 'Al Ahly SC · since 1907') + '</span>' +
             '<h1>' + ar('مفيش مقارنة', 'Nothing compares') + '</h1>' +
@@ -957,10 +982,10 @@ window.SOCIAL_LINKS = {
                 return '<div><b>' + s.value + '</b><span>' + t(s.label) + '</span></div>';
             }).join('') + '</div></section>' +
 
-            '<figure class="club-band club-band-fans">' +
-            '<a class="club-band-link" href="#/fans">' +
-            '<img src="' + fansBanner() + '" alt="' + ar('بانر جمهور الأهلي 74', 'The Ahly Fans 74 banner') + '">' +
-            '</a></figure>' +
+            '<a class="club-fans-link" href="#/fans">' +
+            '<span><b>' + fansTitle + '</b>' +
+            '<span>' + ar('الألتراس، المدرج، التيفو، والأغاني', 'Ultras, the terrace, the tifos, the songs') + '</span></span>' +
+            '<em>' + ar('اقرا الحكاية', 'Read it') + '</em></a>' +
 
             '<div class="club-cards">' +
             '<div class="club-card"><span class="club-card-label">' + ar('الماتش الجاي', 'Next match') + '</span>' +
