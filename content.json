@@ -1292,6 +1292,17 @@
         }
       },
       {
+        "path": "/fans",
+        "title": {
+          "ar": "الجمهور",
+          "en": "The fans"
+        },
+        "blurb": {
+          "ar": "حكاية المدرجات: الألتراس، التيفو، والأغاني",
+          "en": "The story of the terraces: ultras, tifos and songs"
+        }
+      },
+      {
         "path": "/chants",
         "title": {
           "ar": "الأهازيج",
@@ -1511,7 +1522,108 @@
         }
       }
     ],
-    "videos": []
+    "videos": [],
+    "fans": {
+      "banner": "img/fans74.jpg",
+      "title": {
+        "ar": "حكاية جمهور الأهلي",
+        "en": "The story of Al Ahly's fans"
+      },
+      "intro": {
+        "ar": "الأهلي مش 156 بطولة وبس، هو كمان مدرجات. من روابط المشجعين لأول ألتراس في مصر، ومن اللافتات للبيرو، ومن أغنية بتتقال في الاستاد لأغنية بتتوارث. دي حكاية الجمهور اللي بيتقال عليه اللاعب رقم 12.",
+        "en": "Al Ahly is not only 156 trophies, it is also the stands. From fan clubs to the first ultras group in Egypt, from banners to pyro, and from a song sung in the stadium to one passed down. This is the story of the fans they call the twelfth player."
+      },
+      "blocks": [
+        {
+          "title": {
+            "ar": "البداية: من الرابطة للألتراس",
+            "en": "Beginnings: from fan club to ultras"
+          },
+          "body": {
+            "ar": "التشجيع المنظم عند الأهلي بدأ من روابط المشجعين، وكانت منها رابطة Ahly Fans Club. من أعضاء الرابطة دي اتأسست ألتراس أهلاوي (UA07)، وأول مرة رفعت لافتتها كانت في ماتش إنبي يوم 13 أبريل 2007، وبكده بقت أول مجموعة ألتراس في مصر.",
+            "en": "Organised support at Al Ahly began with fan clubs, among them Ahly Fans Club. Members of that club went on to found Ultras Ahlawy (UA07), which raised its banner for the first time at the ENPPI match on 13 April 2007, making it the first ultras group in Egypt."
+          }
+        },
+        {
+          "title": {
+            "ar": "المدرج: التالتة شمال",
+            "en": "The terrace: the north stand"
+          },
+          "body": {
+            "ar": "المكان اللي اختارته المجموعة كان المدرج الشمالي، التالتة شمال، وملعب القاهرة الدولي هو البيت الكبير. ومن هناك اتولد شكل المدرج اللي الناس عارفه: لافتات، أعلام، ووقفة واحدة.",
+            "en": "The group made the north stand its home, with Cairo International Stadium as the big stage. From there came the look people know: banners, flags and one voice."
+          }
+        },
+        {
+          "title": {
+            "ar": "التيفو والبيرو",
+            "en": "Tifos and pyro"
+          },
+          "body": {
+            "ar": "ألتراس أهلاوي اتعرفت باللافتات والعروض النارية. من أشهرها شعار الأهلي الكبير في ماتش سوبر سبورت يونايتد في دوري الأبطال، والشيطان الأحمر في ماتش الزمالك، وعرض بيرو في الدقيقة 55 قدام زيسكو يونايتد.",
+            "en": "Ultras Ahlawy became known for its banners and pyro shows: the big Al Ahly crest at the SuperSport United Champions League match, the red devil against Zamalek, and a pyro show in the 55th minute against ZESCO United."
+          }
+        },
+        {
+          "title": {
+            "ar": "الأغاني اللي اتعلمتها المدرجات",
+            "en": "The songs the terraces learned"
+          },
+          "body": {
+            "ar": "المجموعة هي اللي عرّفت المدرجات المصرية على الأغاني الطويلة، مش الهتاف القصير بس. أشهرها «أعظم نادي في الكون»، اللي بقت شعار وأغنية وألبوم. والنشيد «قوم يا أهلي» بكلمات فكري أباظة وألحان محمود الشريف لسه بيتقال قبل الماتشات.",
+            "en": "The group brought long-form songs to Egyptian terraces, not just short chants. The best known is “A'zam Nady Fi El Koon”, which became a slogan, a song and an album. The anthem “Qoum ya Ahly”, with lyrics by Fekry Abaza and music by Mahmoud El Sherif, is still sung before matches."
+          }
+        },
+        {
+          "title": {
+            "ar": "الأيام البعيدة",
+            "en": "Away days"
+          },
+          "body": {
+            "ar": "الجمهور مش على ملعب القاهرة بس. ألتراس أهلاوي بتشجع فرق النادي في كرة السلة والطائرة واليد كمان، وبتسافر مع الفريق في البطولات الأفريقية بره مصر.",
+            "en": "The support is not only at Cairo International. Ultras Ahlawy also follows the club's basketball, volleyball and handball teams, and travels with the side for African competitions abroad."
+          }
+        },
+        {
+          "title": {
+            "ar": "اللاعب رقم 12",
+            "en": "The twelfth player"
+          },
+          "body": {
+            "ar": "الجمهور عند الأهلي بيتقال عليه اللاعب رقم 12، وده مش مجاز وبس. الفريق اللي بيلعب قدام مدرج مليان بيلعب بشكل، واللي بيلعب في استاد فاضي بيلعب بشكل تاني، والمدرجات عندها أغاني بتتغير حسب الموقف: بداية صعبة، أو متأخرين في النتيجة، أو فايزين في آخر دقيقة.",
+            "en": "Al Ahly's fans are called the twelfth player, and it is not only a figure of speech. A team playing in front of a full stand plays one way, and one playing in an empty stadium another, and the terraces have songs that change with the moment: a hard start, being behind, or winning in the last minute."
+          }
+        },
+        {
+          "title": {
+            "ar": "المدرجات بعد 2018",
+            "en": "The stands after 2018"
+          },
+          "body": {
+            "ar": "في 2018 ألتراس أهلاوي أعلن تجميد نشاطه، والتشجيع رجع للمدرجات بشكل تاني، لكن الروح نفسها: نفس الأغاني، ونفس الوقفة، ونفس الفكرة إن الجمهور هو اللي بيكمّل الفريق.",
+            "en": "In 2018 Ultras Ahlawy announced it was freezing its activity. Support returned to the stands in another form, but the spirit stayed the same: the same songs, the same stance, and the same idea that the fans are what complete the team."
+          }
+        },
+        {
+          "title": {
+            "ar": "الرقم 74",
+            "en": "The number 74"
+          },
+          "body": {
+            "ar": "في 1 فبراير 2012، وبعد ماتش المصري والأهلي في بورسعيد، مات 74 شخص، معظمهم من جمهور الأهلي. الرقم ده مش شعار ولا زينة، هو عدد الناس اللي ماتوا في اليوم ده. من يومها والمدرجات بتحمله: لافتات فيها 74 وأسماء الشهداء، ووقفة في الدقيقة 74 من الماتشات، وذكرى بتتكرر كل سنة في أول فبراير.",
+            "en": "On 1 February 2012, after the Masry v Ahly match in Port Said, 74 people died, most of them Al Ahly fans. The number is not a slogan or decoration: it is how many people died that day. Since then the terraces carry it: banners with 74 and the names of the dead, a pause in the 74th minute of matches, and a memorial repeated every 1 February."
+          }
+        }
+      ],
+      "chantsRef": {
+        "ar": "الأهازيج كاملة، بالكلمات، في قسم الأهازيج.",
+        "en": "The full chants, with their words, are in the chants section."
+      },
+      "sources": {
+        "ar": "حكاية الجمهور من صفحة ألتراس أهلاوي على ويكيبيديا: التأسيس في 13 أبريل 2007، والمدرج الشمالي، والتيفو، وأغنية «أعظم نادي في الكون». وبيان تجميد النشاط من الموقع الرسمي للنادي في أبريل 2018. النشيد وكلماته من قسم الأهازيج في الموقع. ورقم 74 وعدد الضحايا من تغطية بي بي سي لأحداث 1 فبراير 2012، ولافتات الشهداء من الموقع الرسمي للنادي (يناير 2018)، ووقفة الدقيقة 74 من اليوم السابع (نوفمبر 2018).",
+        "en": "Fan history from the Ultras Ahlawy page on Wikipedia: the founding on 13 April 2007, the north stand, the tifos and “A'zam Nady Fi El Koon”. The freeze statement is from the club's official site in April 2018. The anthem and its lyrics come from the chants section of this site. The number 74 and the death toll come from BBC coverage of 1 February 2012, the memorial banners from the club's official site (January 2018), and the 74th-minute pause from Youm7 (November 2018)."
+      }
+    }
   },
   "legends": {
     "legends": [

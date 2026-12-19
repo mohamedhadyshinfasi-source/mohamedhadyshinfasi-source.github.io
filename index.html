@@ -312,6 +312,7 @@ html[data-club-night='1'] .club-page-head, html[data-club-night='1'] .club-foote
 .club-band { margin: 14px -24px; }
 @media (min-width: 768px) { .club-band { margin-left: -36px; margin-right: -36px; } }
 .club-band img { display: block; width: 100%; height: auto; }
+.club-band a.club-band-link { display: block; }
 .club-band figcaption {
     font-size: 11.5px; color: var(--club-muted); padding: 6px 24px 0;
 }
@@ -859,6 +860,7 @@ window.SOCIAL_LINKS = {
         { path: '/xi', ar: 'التشكيلة', en: 'XI' },
         { path: '/moments', ar: 'لحظات', en: 'Moments' },
         { path: '/photos', ar: 'الصور', en: 'Photos' },
+        { path: '/fans', ar: 'الجمهور', en: 'The fans' },
         { path: '/chants', ar: 'الأهازيج', en: 'Chants' },
         { path: '/poll', ar: 'تصويت', en: 'Poll' }
     ];
@@ -955,10 +957,10 @@ window.SOCIAL_LINKS = {
                 return '<div><b>' + s.value + '</b><span>' + t(s.label) + '</span></div>';
             }).join('') + '</div></section>' +
 
-            '<figure class="club-band">' +
-            '<img src="' + PHOTOS.sundowns + '" alt="' + ar('استاد القاهرة مليان في مباراة الأهلي وصن داونز', 'A full Cairo International Stadium for Al Ahly v Sundowns') + '">' +
-            '<figcaption>' + ar('استاد القاهرة في مباراة الأهلي وصن داونز، 2020. صورة: Crosskimo، رخصة CC BY-SA 4.0.',
-                'Cairo International Stadium at Al Ahly v Sundowns, 2020. Photo: Crosskimo, CC BY-SA 4.0.') + '</figcaption></figure>' +
+            '<figure class="club-band club-band-fans">' +
+            '<a class="club-band-link" href="#/fans">' +
+            '<img src="' + fansBanner() + '" alt="' + ar('بانر جمهور الأهلي 74', 'The Ahly Fans 74 banner') + '">' +
+            '</a></figure>' +
 
             '<div class="club-cards">' +
             '<div class="club-card"><span class="club-card-label">' + ar('الماتش الجاي', 'Next match') + '</span>' +
@@ -1244,6 +1246,26 @@ window.SOCIAL_LINKS = {
                 'Photos: Crosskimo (CC BY-SA 4.0), Citadelite (CC BY-SA 3.0), Zo3a (CC BY-SA 3.0), Samir I. Sharbaty (CC BY-SA 3.0), via Wikimedia Commons.'))) +
             photos(ar('استاد القاهرة', 'Cairo International Stadium'),
                 [{ src: PHOTOS.sundowns, alt: ar('بانوراما استاد القاهرة', 'Panorama of Cairo International Stadium') }]);
+    };
+
+    function fansBanner() {
+        return (STORY.fans && STORY.fans.banner) ? STORY.fans.banner : 'img/fans74.jpg';
+    }
+
+    PAGES['/fans'] = function () {
+        var fans = STORY.fans;
+        if (!fans) {
+            return pageTitle(ar('حكاية جمهور الأهلي', 'The story of Al Ahly fans'),
+                ar('المحتوى بيتحمّل من الموقع، جرّب تحديث الصفحة.', 'The content loads from the site, try refreshing the page.'));
+        }
+        return pageTitle(t(fans.title), iso(t(fans.intro))) +
+            '<figure class="club-band"><img src="' + fansBanner() + '" alt="' + ar('بانر جمهور الأهلي 74', 'The Ahly Fans 74 banner') + '"></figure>' +
+            (fans.blocks || []).map(function (block) {
+                return group('', t(block.title), paragraph(iso(t(block.body))));
+            }).join('') +
+            group('', ar('من الأهازيج', 'From the chants'), bullets(STORY.chants.map(function (chant) { return t(chant.title); }))) +
+            note(t(fans.chantsRef) + ' <a href="#/chants">' + ar('الأهازيج', 'Chants') + '</a>') +
+            closing(t(fans.sources));
     };
 
     PAGES['/chants'] = function () {
