@@ -751,18 +751,25 @@ main{padding-bottom:26px;}
 
 /* home: his banner is the club card's background, the card's own text sits over it */
 .club-hero-banner{
-  background:linear-gradient(180deg,rgba(0,0,0,.42) 0%,rgba(0,0,0,.34) 30%,rgba(0,0,0,.88) 100%),
-    url('img/fans74.jpg') !important;
-  background-size:cover,cover !important;
-  background-position:center,center !important;
-  background-repeat:no-repeat,no-repeat !important;
+  position:relative;overflow:hidden;isolation:isolate;
+  background:#7d0010 !important;
   box-shadow:0 10px 26px rgba(0,0,0,.28) !important;
 }
+.club-hero-banner::before{
+  content:'';position:absolute;inset:-12px;z-index:0;
+  background:url('img/fans74.jpg') center/cover no-repeat;
+  filter:blur(5px) saturate(.95);transform:scale(1.03);
+}
+.club-hero-banner::after{
+  content:'';position:absolute;inset:0;width:auto;height:auto;border:0;border-radius:0;z-index:1;
+  background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,.30) 40%,rgba(0,0,0,.90) 82%,rgba(0,0,0,.94) 100%);
+}
+.club-hero-banner > *{position:relative;z-index:2;}
 .club-hero-banner .club-hero-kicker{color:var(--app-gold-on-red) !important;}
 .club-hero-banner .club-hero-kicker i{background:var(--app-gold-on-red) !important;}
 .club-hero-banner h1,.club-hero-banner p{color:#fff !important;font-weight:900 !important;text-shadow:0 2px 14px rgba(0,0,0,.55) !important;}
 .club-hero-banner p{font-weight:400 !important;}
-.club-hero-banner .club-hero-stats div{background:rgba(0,0,0,.46) !important;border-color:rgba(255,255,255,.22) !important;}
+.club-hero-banner .club-hero-stats div{background:rgba(0,0,0,.30) !important;border-color:rgba(255,255,255,.26) !important;}
 .club-hero-banner .club-hero-stats b,.club-hero-banner .club-hero-stats span{color:#fff !important;}
 .club-fans-link{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0 2px;
   padding:12px 14px;border-radius:16px;background:#fff;border:1px solid var(--app-line);text-decoration:none;}
