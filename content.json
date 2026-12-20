@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "20 ديسمبر 2026، 4:40 م",
+          "en": "20 December 2026, 4:40 PM"
+        },
+        "title": {
+          "ar": "تشكيل الأهلي الرسمي أمام الرجاء",
+          "en": "Al Ahly’s official XI against Raja"
+        },
+        "body": {
+          "ar": "قمصان أعلن التشكيل الرسمي لماتش الرجاء الليلة على استاد القاهرة: مصطفى شوبير في الحراسة، ومحمد هاني وأشرف داري وياسر إبراهيم وأحمد نبيل كوكا في الدفاع، ومروان عطية وإمام عاشور وعلي محمود وأحمد سيد زيزو وطاهر محمد طاهر في الوسط، وأشرف بن شرقي في الهجوم. والبدلاء: محمد الشناوي وهادي رياض وسفيان بنجديدة وأكرم توفيق وحسين الشحات وعمر الساعي ومحمد مجدي أفشة وتوفيق محمد ومحمد عبد الله.",
+          "en": "Komsan named the official XI for tonight’s Raja match at Cairo International: Mostafa Shobeir in goal; Mohamed Hany, Ashraf Dari, Yasser Ibrahim and Ahmed Nabil Kouka in defence; Marwan Attia, Emam Ashour, Ali Mahmoud, Ahmed Sayed Zizo and Taher Mohamed Taher in midfield; Ashraf Ben Sharqi up front. On the bench: El Shenawy, Hadi Riyad, Benjdida, Akram Tawfik, El Shahat, El Saai, Afsha, Tawfik Mohamed and Mohamed Abdallah."
+        }
+      },
+      {
+        "date": {
           "ar": "17 ديسمبر 2026",
           "en": "17 December 2026"
         },
