@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "20 ديسمبر 2026، 8:40 م",
+          "en": "20 December 2026, 8:40 PM"
+        },
+        "title": {
+          "ar": "بنجديدة: التحضير كان سر التفوق على الرجاء",
+          "en": "Benjdida: the preparation was the secret behind beating Raja"
+        },
+        "body": {
+          "ar": "سفيان بنجديدة، مهاجم الأهلي المغربي، قال إن الفوز 3-1 على الرجاء خطوة كبيرة نحو ربع نهائي الكونفدرالية، وإن الجهاز الفني بقيادة سامي قمصان حضّر اللاعبين على كل التفاصيل الفنية والخططية، وده اللي خلّى الفريق يظهر بشكل قوي ويكسب. وأضاف إن ماتش الرجاء كان ليه طابع خاص عنده، وكان هدفه يكسب مع الأهلي ويقرّب الفريق من بطاقة التأهل.",
+          "en": "Al Ahly’s Moroccan forward Sofiane Benjdida said the 3-1 win over Raja is a big step towards the Confederation Cup quarter-finals, and that Samy Komsan’s staff prepared the players on every technical and tactical detail, which is why the team performed strongly and won. He added that the Raja match was special for him and that his aim was to win with Al Ahly and move the team closer to qualification."
+        }
+      },
+      {
+        "date": {
           "ar": "20 ديسمبر 2026",
           "en": "20 December 2026"
         },
