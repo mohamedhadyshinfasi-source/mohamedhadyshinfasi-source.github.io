@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "20 ديسمبر 2026",
+          "en": "20 December 2026"
+        },
+        "title": {
+          "ar": "فوز 3-1 على الرجاء بهدفين في آخر عشر دقايق",
+          "en": "A 3-1 win over Raja with two goals in the last ten minutes"
+        },
+        "body": {
+          "ar": "الأهلي كسب الرجاء البيضاوي 3-1 على استاد القاهرة في الجولة التالتة من دور المجموعات بالكونفدرالية، بعد شوط أول من غير أهداف. أحمد نبيل كوكا افتتح النتيجة في الدقيقة 64، والرجاء عادل عن طريق دحمدان في 68، وأشرف بن شرقي سجل هدف الفوز في 89، وعمر الساعي ضاف التالت في الوقت بدل الضائع. الفريق كمل بثلاث انتصارات من ثلاث ماتشات في المجموعة.",
+          "en": "Al Ahly beat Raja Casablanca 3-1 at Cairo International in the third round of the Confederation Cup group stage, after a goalless first half. Ahmed Nabil Kouka opened the scoring on 64 minutes, Raja equalised through Dahmane on 68, Ashraf Ben Sharqi won it on 89 and Omar El Saai added the third in stoppage time. The team has now won all three of its group matches."
+        }
+      },
+      {
+        "date": {
           "ar": "20 ديسمبر 2026، 4:40 م",
           "en": "20 December 2026, 4:40 PM"
         },
@@ -1093,20 +1107,20 @@
     ],
     "nextMatch": {
       "home": {
+        "ar": "سيراميكا كليوباترا",
+        "en": "Ceramica Cleopatra"
+      },
+      "away": {
         "ar": "الأهلي",
         "en": "Al Ahly"
       },
-      "away": {
-        "ar": "الرجاء البيضاوي",
-        "en": "Raja Casablanca"
-      },
       "when": {
-        "ar": "الأحد 20 ديسمبر 2026، 6 مساءً بتوقيت القاهرة",
-        "en": "Sunday 20 December 2026, 6 pm Cairo time"
+        "ar": "الخميس 24 ديسمبر 2026، 8 مساءً بتوقيت القاهرة",
+        "en": "Thursday 24 December 2026, 8 pm Cairo time"
       },
       "detail": {
-        "ar": "الجولة الثالثة من دور المجموعات في كأس الكونفدرالية الأفريقية، استاد القاهرة الدولي",
-        "en": "CAF Confederation Cup group stage, round 3, Cairo International Stadium"
+        "ar": "الجولة 12 من الدوري المصري الممتاز",
+        "en": "Egyptian Premier League round 12"
       }
     },
     "pollOptions": [
@@ -1136,6 +1150,25 @@
       "en": "Who is the greatest Al Ahly player?"
     },
     "recentResults": [
+      {
+        "date": {
+          "ar": "20 ديسمبر",
+          "en": "20 Dec"
+        },
+        "home": {
+          "ar": "الأهلي",
+          "en": "Al Ahly"
+        },
+        "away": {
+          "ar": "الرجاء البيضاوي",
+          "en": "Raja Casablanca"
+        },
+        "score": "3-1",
+        "comp": {
+          "ar": "الكونفدرالية",
+          "en": "Confederation Cup"
+        }
+      },
       {
         "date": {
           "ar": "14 ديسمبر",
@@ -1172,25 +1205,6 @@
         "comp": {
           "ar": "الدوري",
           "en": "League"
-        }
-      },
-      {
-        "date": {
-          "ar": "6 ديسمبر",
-          "en": "6 Dec"
-        },
-        "home": {
-          "ar": "أسكو دي كارا",
-          "en": "ASKO de Kara"
-        },
-        "away": {
-          "ar": "الأهلي",
-          "en": "Al Ahly"
-        },
-        "score": "0-2",
-        "comp": {
-          "ar": "الكونفدرالية",
-          "en": "Confederation Cup"
         }
       }
     ],
