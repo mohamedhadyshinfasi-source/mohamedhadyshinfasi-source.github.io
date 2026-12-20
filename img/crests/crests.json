@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "dir": "img/crests/",
+  "note": "Crest library. To add a club: drop its PNG in this folder and add one entry below (file + names). No code change needed.",
+  "clubs": [
+    {
+      "id": "al-ahly",
+      "file": "al-ahly.png",
+      "scale": 1.34,
+      "names": {
+        "ar": [
+          "الأهلي",
+          "الاهلي",
+          "الأهلى",
+          "الاهلى",
+          "أهلي",
+          "اهلي",
+          "النادي الأهلي",
+          "الأهلي المصري",
+          "الاهلى المصرى"
+        ],
+        "en": [
+          "Al Ahly",
+          "Ahly",
+          "Al Ahly SC",
+          "Al Ahly FC",
+          "AlAhly",
+          "Al Ahly Club",
+          "Ahly SC"
+        ]
+      }
+    },
+    {
+      "id": "ceramica-cleopatra",
+      "file": "ceramica-cleopatra.png",
+      "scale": 1.0,
+      "names": {
+        "ar": [
+          "سيراميكا كليوباترا",
+          "سيراميكا",
+          "سيراميكا كليوباترا FC",
+          "سيراميكا كليوباترا إف سي"
+        ],
+        "en": [
+          "Ceramica Cleopatra",
+          "Ceramica",
+          "Ceramica Cleopatra FC"
+        ]
+      }
+    },
+    {
+      "id": "ittihad-alexandria",
+      "file": "ittihad-alexandria.png",
+      "scale": 1.1,
+      "names": {
+        "ar": [
+          "الاتحاد السكندري",
+          "الاتحاد السكندرى",
+          "الاتحاد",
+          "اتحاد الإسكندرية",
+          "اتحاد الاسكندرية"
+        ],
+        "en": [
+          "Ittihad Alexandria",
+          "Al Ittihad Alexandria",
+          "Ittihad",
+          "Al Ittihad"
+        ]
+      }
+    },
+    {
+      "id": "raja-casablanca",
+      "file": "raja-casablanca.png",
+      "scale": 1.12,
+      "names": {
+        "ar": [
+          "الرجاء البيضاوي",
+          "الرجاء البيضاوى",
+          "الرجاء",
+          "الرجاء المغربي",
+          "الرجاء الرياضي",
+          "الرجاء الرياضى"
+        ],
+        "en": [
+          "Raja Casablanca",
+          "Raja",
+          "Raja Club Athletic",
+          "RCA"
+        ]
+      }
+    },
+    {
+      "id": "primeiro-agosto",
+      "file": "primeiro-agosto.png",
+      "scale": 1.0,
+      "names": {
+        "ar": [
+          "بريميرو دي أوجوستو",
+          "بريميرو دي اجوستو",
+          "بريميرو",
+          "بريميرو دي أجوستو"
+        ],
+        "en": [
+          "Primeiro de Agosto",
+          "Primeiro",
+          "1º de Agosto",
+          "CD Primeiro de Agosto"
+        ]
+      }
+    },
+    {
+      "id": "asko-kara",
+      "file": "asko-kara.png",
+      "scale": 1.0,
+      "names": {
+        "ar": [
+          "أسكو دي كارا",
+          "اسكو دي كارا",
+          "أسكو كارا",
+          "اسكو كارا",
+          "أسكو"
+        ],
+        "en": [
+          "ASKO de Kara",
+          "ASKO Kara",
+          "ASKO",
+          "AS Ko de Kara"
+        ]
+      }
+    }
+  ]
+}
