@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "21 ديسمبر 2026، 8:00 ص",
+          "en": "21 December 2026, 8:00 AM"
+        },
+        "title": {
+          "ar": "ثلاثي من مجلس إدارة الأهلي يسافر ألمانيا اليوم للاطمئنان على الخطيب",
+          "en": "Three Al Ahly board members travel to Germany today to check on El Khatib"
+        },
+        "body": {
+          "ar": "ياسين منصور نائب رئيس النادي، وخالد مرتجي أمين الصندوق، وسيد عبد الحفيظ عضو مجلس الإدارة، بيسافروا ألمانيا النهاردة للاطمئنان على محمود الخطيب ومؤازرته في فترة علاجه. السفر كان متحدد من يوم الجمعة بعد ماتش الرجاء.",
+          "en": "Vice-president Yassin Mansour, treasurer Khaled Mortagy and board member Sayed Abdel Hafiz travel to Germany today to check on Mahmoud El Khatib and support him during his treatment. The trip was set on Friday, after the Raja match."
+        }
+      },
+      {
+        "date": {
           "ar": "20 ديسمبر 2026، 11:13 م",
           "en": "20 December 2026, 11:13 PM"
         },
