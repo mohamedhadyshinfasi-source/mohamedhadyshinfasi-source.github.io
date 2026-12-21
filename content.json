@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "21 ديسمبر 2026، 3:50 م",
+          "en": "21 December 2026, 3:50 PM"
+        },
+        "title": {
+          "ar": "الأهلي بعت بيان شكر للسفارة المصرية في ألمانيا",
+          "en": "Al Ahly issue statement thanking Egypt's embassy in Germany"
+        },
+        "body": {
+          "ar": "مجلس إدارة الأهلي، برئاسة محمود الخطيب، أصدر بيان رسمي شكر فيه الدكتور محمد البدري سفير مصر في ألمانيا ومحمد حيدر قنصل مصر في فرانكفورت على جهودهم ومتابعتهم، وثمّن شغل طاقم السفارة معاهم، وقال إن الاهتمام ده بيعكس دور الدبلوماسية المصرية في رعاية رموز البلد بالخارج. البيان من الموقع الرسمي للنادي، واتنشر كمان في اليوم السابع والقاهرة 24.",
+          "en": "Al Ahly's board, headed by Mahmoud El Khatib, issued an official statement thanking Egypt's ambassador in Germany, Dr Mohamed El Badry, and Egypt's consul in Frankfurt, Mohamed Haidar, for their efforts and follow-up, praising the embassy staff's work and saying the attention reflects Egypt's diplomatic role in looking after the country's figures abroad. The statement is on the club's official site and was reported by Youm7 and Cairo24."
+        }
+      },
+      {
+        "date": {
           "ar": "21 ديسمبر 2026، 1:05 م",
           "en": "21 December 2026, 1:05 PM"
         },
