@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "21 ديسمبر 2026، 1:05 م",
+          "en": "21 December 2026, 1:05 PM"
+        },
+        "title": {
+          "ar": "استاد القاهرة يقفل 35 يوم.. والأهلي يلعب على السلام في الفترة الجاية",
+          "en": "Cairo Stadium closed for 35 days; Al Ahly move to Al Salam"
+        },
+        "body": {
+          "ar": "هيئة استاد القاهرة الدولي أعلنت غلق الملعب الرئيسي 35 يوم من النهاردة الاثنين 21 ديسمبر، عشان أعمال الصيانة وزراعة البذرة الشتوية، بعد ما استضاف ماتش الأهلي والرجاء امبارح. الأهلي هيلعب مبارياته في الفترة دي على ستاد السلام بديلًا لاستاد القاهرة، وأول ماتش ليه هو سيراميكا كليوباترا الخميس 24 ديسمبر الساعة 8 مساءً على ستاد المقاولون العرب في الجولة 12 من الدوري. الخبر من يلاكورة واليوم السابع وكورة بلس والقاهرة 24.",
+          "en": "The Cairo International Stadium authority announced the main pitch is closed for 35 days starting today, Monday 21 December, for maintenance and winter re-seeding, a day after it hosted Al Ahly against Raja. Al Ahly will play their coming home games at Al Salam Stadium instead, starting with Ceramica Cleopatra on Thursday 24 December at 8 pm at Arab Contractors Stadium in Egyptian Premier League round 12. Reported by Yallakora, Youm7, Kora Plus and Cairo24."
+        }
+      },
+      {
+        "date": {
           "ar": "21 ديسمبر 2026، 12:25 م",
           "en": "21 December 2026, 12:25 PM"
         },
@@ -1189,8 +1203,8 @@
         "en": "Thursday 24 December 2026, 8 pm Cairo time"
       },
       "detail": {
-        "ar": "الجولة 12 من الدوري المصري الممتاز",
-        "en": "Egyptian Premier League round 12"
+        "ar": "الجولة 12 من الدوري المصري الممتاز، على ستاد المقاولون العرب",
+        "en": "Egyptian Premier League round 12, at Arab Contractors Stadium"
       }
     },
     "pollOptions": [
