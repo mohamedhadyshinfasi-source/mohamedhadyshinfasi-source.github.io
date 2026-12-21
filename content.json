@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "21 ديسمبر 2026",
+          "en": "21 December 2026"
+        },
+        "title": {
+          "ar": "الأهلي: مفيش دعوة رسمية للسوبر المصري ولسنا طالبين تجنّب بيراميدز",
+          "en": "Al Ahly: no official Super Cup invitation yet, and we did not ask to avoid Pyramids"
+        },
+        "body": {
+          "ar": "جمال جبر، رئيس المنظومة الإعلامية بالنادي، قال لخالد الغندور إن اتحاد الكرة ما تواصلش مع الأهلي لحد دلوقتي بخصوص المشاركة في السوبر المصري اللي هيتلعب في قطر، وإن النادي ما طلبش يتجنب مواجهة بيراميدز. الكلام نقله البلد والوطن والفجر ومصر 2030.",
+          "en": "Gamal Gaber, head of the club’s media apparatus, told Khaled El Ghandour that the Egyptian Football Association has not contacted Al Ahly about playing the Egyptian Super Cup in Qatar, and that the club never asked to avoid facing Pyramids. Reported by El Balad, El Watan, Elfagr and Msr2030."
+        }
+      },
+      {
+        "date": {
           "ar": "21 ديسمبر 2026، 8:00 ص",
           "en": "21 December 2026, 8:00 AM"
         },
