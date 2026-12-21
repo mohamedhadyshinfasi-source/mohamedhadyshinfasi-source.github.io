@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "21 ديسمبر 2026، 12:25 م",
+          "en": "21 December 2026, 12:25 PM"
+        },
+        "title": {
+          "ar": "الأهلي رجع للتدريب على التتش النهاردة وبدأ التحضير لسيراميكا من غير راحة",
+          "en": "Al Ahly back training at El Tetsh today, preparing for Ceramica with no rest day"
+        },
+        "body": {
+          "ar": "الفريق الأول استأنف تدريباته الجماعية النهاردة على ملعب مختار التتش بعد ما خلصت أعمال زراعة البذرة الشتوية. الجهاز الفني بقيادة سامي قمصان قرر إن الفريق يكمل من غير راحة سلبية بعد الفوز على الرجاء، واللاعيبة اللي شاركوا أساسي في الماتش عملوا تدريبات استشفائية، والمران الجماعي واقف بكرة الثلاثاء. الماتش الجاي مع سيراميكا كليوباترا الخميس 24 ديسمبر الساعة 8 مساءً في الجولة 12 من الدوري المصري. الخبر من القاهرة مباشر وفيتو جيت واليوم السابع.",
+          "en": "The first team resumed group training today at Mokhtar El Tetsh after winter pitch re-seeding work finished. Sami Komsan's staff decided there would be no rest day after the Raja win; players who started that match did recovery work, and the group has Tuesday off. Next up is Ceramica Cleopatra on Thursday 24 December at 8 pm, Egyptian Premier League round 12. Reported by Cairo Mubasher, Vetogate and Youm7."
+        }
+      },
+      {
+        "date": {
           "ar": "21 ديسمبر 2026",
           "en": "21 December 2026"
         },
@@ -1410,7 +1424,7 @@
       }
     ],
     "sources": {
-      "ar": "الأرقام والبطلات من الموقع الرسمي للنادي الأهلي (صفحة البطولات والأخبار)، وتواريخ التأسيس من سجل النادي، وأرقام القمة من إحصاء يلا سكور حتى قمة 11 أكتوبر 2026، وقائمة الهدافين من النهار الرياضي (سبتمبر 2024). نتيجة المباراة وموعد المباراة الجاية من الموقع الرسمي للنادي الأهلي (صفحة الأخبار) ومن FilGoal. الصور من ويكيميديا كومنز برخصها المذكورة. خبر جراحة الخطيب من اليوم السابع والجزيرة والعربية، وخبر حضور الجماهير من يلا كورة، وخبر العناية المركزة من بيان النادي، وخبر اطمئنان الرئيس من بيان رئاسة الجمهورية، وتصريحات اللجنة الطبية من المصري اليوم والجمهورية. ونتائج الماتشات وتشكيل الفريق من الموقع الرسمي للنادي، ونتيجة ماتش الرجاء كمان من كورة بلس والشرق. اتقرأ كله يوم 20 ديسمبر 2026.",
+      "ar": "الأرقام والبطلات من الموقع الرسمي للنادي الأهلي (صفحة البطولات والأخبار)، وتواريخ التأسيس من سجل النادي، وأرقام القمة من إحصاء يلا سكور حتى قمة 11 أكتوبر 2026، وقائمة الهدافين من النهار الرياضي (سبتمبر 2024). نتيجة المباراة وموعد المباراة الجاية من الموقع الرسمي للنادي الأهلي (صفحة الأخبار) ومن FilGoal. الصور من ويكيميديا كومنز برخصها المذكورة. خبر جراحة الخطيب من اليوم السابع والجزيرة والعربية، وخبر حضور الجماهير من يلا كورة، وخبر العناية المركزة من بيان النادي، وخبر اطمئنان الرئيس من بيان رئاسة الجمهورية، وتصريحات اللجنة الطبية من المصري اليوم والجمهورية. ونتائج الماتشات وتشكيل الفريق من الموقع الرسمي للنادي، ونتيجة ماتش الرجاء كمان من كورة بلس والشرق. اتقرأ كله يوم 21 ديسمبر 2026.",
       "en": "Trophies and news come from Al Ahly’s official site; founding dates from the club’s own history; derby figures from Yalla Score’s tally up to the 11 October 2026 derby; the scorers list from Al Nahar (September 2024). The match result and the next fixture come from Al Ahly’s official site (news) and FilGoal. Photos from Wikimedia Commons under the licences credited. The surgery report comes from Youm7, Al Jazeera and Al Arabiya, and the crowd figure from Yallakora; the intensive care update from the club’s statement and the president’s message from the presidency’s statement, and the medical committee’s update from Almasryalyoum and Gomhuria. Match results and the lineup come from the club’s official site, and the Raja result also from Kora Plus and Asharq. Everything was read on 20 December 2026."
     },
     "storyBlocks": [
