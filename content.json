@@ -2081,6 +2081,61 @@
             "en": "He was part of the first Al Ahly side to win the Egyptian league in 1948–49 and also coached the team that season. The club’s old stadium and its current training ground carry his name."
           }
         ]
+      },
+      {
+        "id": "maaloul",
+        "name": {
+          "ar": "علي معلول",
+          "en": "Ali Maaloul"
+        },
+        "tag": {
+          "ar": "الظهير التونسي.. أول أجنبي يلبس شارة الأهلي",
+          "en": "The Tunisian left-back who became Al Ahly’s first foreign captain"
+        },
+        "years": "2016–2025",
+        "photo": "",
+        "stats": [
+          {
+            "label": {
+              "ar": "سنين في النادي",
+              "en": "Years at the club"
+            },
+            "value": {
+              "ar": "9",
+              "en": "9"
+            }
+          },
+          {
+            "label": {
+              "ar": "بطولات مع الأهلي",
+              "en": "Titles with Al Ahly"
+            },
+            "value": {
+              "ar": "22",
+              "en": "22"
+            }
+          },
+          {
+            "label": {
+              "ar": "دوري أبطال أفريقيا",
+              "en": "Champions Leagues"
+            },
+            "value": {
+              "ar": "4",
+              "en": "4"
+            }
+          }
+        ],
+        "paragraphs": [
+          {
+            "ar": "معلول جه للأهلي في يوليو 2016 من الصفاقسي التونسي، وقعد في النادي 9 سنين لعب فيهم ظهير أيسر أساسي في الجيل اللي كسب دوري أبطال أفريقيا 4 مرات (2020 و2021 و2023 و2024).",
+            "en": "Maaloul joined Al Ahly in July 2016 from CS Sfaxien and spent nine years at the club as the first-choice left-back in the side that won the CAF Champions League four times (2020, 2021, 2023 and 2024)."
+          },
+          {
+            "ar": "مع الأهلي كسب 7 ألقاب دوري مصري و4 كأس مصر و5 سوبر مصري و4 دوري أبطال أفريقيا ولقبين سوبر أفريقي، وبقى أول لاعب غير مصري يلبس شارة قيادة النادي. ساب الأهلي في 2025 ورجع الصفاقسي.",
+            "en": "With Al Ahly he won seven Egyptian Premier League titles, four Egypt Cups, five Egyptian Super Cups, four CAF Champions League titles and two CAF Super Cups, and became the first non-Egyptian to captain the club. He left in 2025 and returned to CS Sfaxien."
+          }
+        ]
       }
     ]
   }
