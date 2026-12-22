@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "22 ديسمبر 2026، 6:20 م",
+          "en": "22 December 2026, 6:20 PM"
+        },
+        "title": {
+          "ar": "رسميًا.. الأهلي أعلن تجديد محمد هاني لحد 2030",
+          "en": "Official: Al Ahly announce Mohamed Hany renewal to 2030"
+        },
+        "body": {
+          "ar": "النادي أعلن رسميًا على حساباته تجديد عقد محمد هاني، الظهير الأيمن وقائد الفريق، لحد صيف 2030. عقد هاني كان خلص بنهاية الموسم الجاري وكان من حقه يوقّع لأي نادي من أول يناير. النادي نزّل فيديو للإعلان مكتوب عليه «محمد هاني.. للقصة فصول جديدة سنكتبها معًا»، وهاني قال فيه: «حكايتي مع الأهلي مش مجرد سنين عدّت، لكنها حكاية عمر.. ولسه مكملين». الخبر من الموقع الرسمي للنادي وفي الجول والقاهرة 24 ويلاكورة.",
+          "en": "The club officially announced on its channels that right-back and team captain Mohamed Hany has renewed until summer 2030. His deal had been due to expire at the end of this season, and he was free to sign for another club from 1 January. The club posted an announcement video captioned \"Mohamed Hany.. for the story, new chapters we will write together\", in which Hany said: \"My story with Al Ahly is not just years that passed, it is a lifetime story.. and we are still going.\" Reported on the club's official site and by FilGoal, Cairo24 and Yallakora."
+        }
+      },
+      {
+        "date": {
           "ar": "21 ديسمبر 2026، 11:10 م",
           "en": "21 December 2026, 11:10 PM"
         },
