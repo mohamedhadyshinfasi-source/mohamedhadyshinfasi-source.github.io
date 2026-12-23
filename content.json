@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "23 ديسمبر 2026، 8:05 م",
+          "en": "23 December 2026, 8:05 PM"
+        },
+        "title": {
+          "ar": "قائمة الأهلي لسيراميكا: 23 لاعب.. وإمام عاشور غايب",
+          "en": "Al Ahly squad for Ceramica: 23 players, Imam Ashour out"
+        },
+        "body": {
+          "ar": "سامي قمصان أعلن قائمة الأهلي لماتش سيراميكا كليوباترا بكرة الخميس الساعة 8 مساءً على استاد المقاولون العرب في الجولة 12 من الدوري. القائمة فيها 23 لاعب: حراسة محمد الشناوي ومصطفى شوبير وحمزة علاء، دفاع أشرف داري وهادي رياض وياسر إبراهيم ومحمد هاني وأحمد عيد وتوفيق محمد وأحمد نبيل كوكا، وسط مروان عطية وأكرم توفيق وعمر الساعي ومحمد مجدي أفشة وعلي محمود وحسين الشحات وطاهر محمد طاهر وأحمد سيد زيزو ومحمد عبد الله، هجوم محمود صلاح وأشرف بن شرقي وسفيان بنجديدة وأقطاي عبد الله. إمام عاشور غايب عن القائمة، ومنصف مستبعد بقرار فني. الخبر من الموقع الرسمي للنادي والقاهرة 24 وبطولات.",
+          "en": "Sami Komsan named Al Ahly's squad for Thursday's 8 pm league match against Ceramica Cleopatra at Arab Contractors Stadium, round 12. The 23-man list: goalkeepers Mohamed El Shenawy, Mostafa Shobeir and Hamza Alaa; defenders Ashraf Dari, Hady Riyad, Yasser Ibrahim, Mohamed Hany, Ahmed Eid, Tawfik Mohamed and Ahmed Nabil Kouka; midfielders Marwan Attia, Akram Tawfik, Omar El Saai, Mohamed Magdy Afsha, Ali Mahmoud, Hussein El Shahat, Taher Mohamed Taher, Ahmed Sayed Zizo and Mohamed Abdallah; forwards Mahmoud Salah, Ashraf Ben Sharqi, Sofiane Benjdida and Abdallah Oktay. Imam Ashour is absent and Munsif is left out by a technical decision. Reported on the club's official site, Cairo24 and Btolat."
+        }
+      },
+      {
+        "date": {
           "ar": "22 ديسمبر 2026، 6:20 م",
           "en": "22 December 2026, 6:20 PM"
         },
