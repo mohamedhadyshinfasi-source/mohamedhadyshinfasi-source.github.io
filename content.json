@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "24 ديسمبر 2026، 7:35 م",
+          "en": "24 December 2026, 7:35 PM"
+        },
+        "title": {
+          "ar": "تشكيل الأهلي لسيراميكا: بنجديدة وحيد في الهجوم",
+          "en": "Al Ahly XI for Ceramica: Benjdida leads the line"
+        },
+        "body": {
+          "ar": "سامي قمصان أعلن تشكيل الأهلي لماتش سيراميكا كليوباترا النهاردة الساعة 8 مساءً على استاد المقاولون العرب في الجولة 12 من الدوري. التشكيل: مصطفى شوبير في الحراسة، وفي الدفاع محمد هاني وأشرف داري وياسر إبراهيم وأحمد نبيل كوكا، وفي الوسط أكرم توفيق وعمر الساعي وعلي محمود وحسين الشحات وأشرف بن شرقي، وفي الهجوم سفيان بنجديدة. على الدكة: محمد الشناوي وهادي رياض وطاهر محمد طاهر ومروان عطية ومحمد مجدي أفشة وتوفيق محمد وأحمد سيد زيزو ومحمد عبد الله ومحمود صلاح. الخبر من الموقع الرسمي للنادي الأهلي.",
+          "en": "Sami Komsan announced Al Ahly's XI for tonight's 8 pm league match against Ceramica Cleopatra at Arab Contractors Stadium, round 12. Mostafa Shobeir in goal; Mohamed Hany, Ashraf Dari, Yasser Ibrahim and Ahmed Nabil Kouka in defence; Akram Tawfik, Omar El Saai, Ali Mahmoud, Hussein El Shahat and Ashraf Ben Sharqi in midfield; Sofiane Benjdida up front. On the bench: Mohamed El Shenawy, Hady Riyad, Taher Mohamed Taher, Marwan Attia, Mohamed Magdy Afsha, Tawfik Mohamed, Ahmed Sayed Zizo, Mohamed Abdallah and Mahmoud Salah. Announced on the club's official site."
+        }
+      },
+      {
+        "date": {
           "ar": "24 ديسمبر 2026، 2:20 م",
           "en": "24 December 2026, 2:20 PM"
         },
