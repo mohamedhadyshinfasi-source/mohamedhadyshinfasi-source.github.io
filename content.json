@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "24 ديسمبر 2026، 2:20 م",
+          "en": "24 December 2026, 2:20 PM"
+        },
+        "title": {
+          "ar": "الأهلي ينعى المستشار محمود فهمي",
+          "en": "Al Ahly mourn former board member Mahmoud Fahmy"
+        },
+        "body": {
+          "ar": "مجلس إدارة الأهلي برئاسة محمود الخطيب نعى المستشار محمود فهمي، عضو مجلس الإدارة الأسبق ورئيس اللجنة القانونية، اللي وافته المنية النهاردة الخميس. فهمي خدم النادي مستشارًا قانونيًا سنين طويلة، ومجلس الإدارة كرمه بالقلادة الذهبية سنة 2021. النادي نعى كمان هلال الفردوسي لاعب الفتح المغربي اللي وافته المنية النهاردة. الخبر من الموقع الرسمي للنادي ومن الوطن سبورت وقناة صدى البلد.",
+          "en": "Al Ahly's board, headed by Mahmoud El Khatib, mourned Counselor Mahmoud Fahmy, former board member and head of the club's legal committee, who died on Thursday. Fahmy served the club as legal counsel for decades and was awarded the club's Golden Collar in 2021. The club also mourned Hilal Al Fardousi, a player at Morocco's Fath Union Sport, who died the same day. Reported on the club's official site, El Watan Sport and Sada El Balad TV."
+        }
+      },
+      {
+        "date": {
           "ar": "23 ديسمبر 2026، 8:05 م",
           "en": "23 December 2026, 8:05 PM"
         },
