@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "24 ديسمبر 2026، 10:05 م",
+          "en": "24 December 2026, 10:05 PM"
+        },
+        "title": {
+          "ar": "سيراميكا 2-2 الأهلي.. بن شرقي أنقذ الأحمر بهدفين",
+          "en": "Ceramica 2-2 Al Ahly: Ben Sharqi's double rescues a point"
+        },
+        "body": {
+          "ar": "الماتش انتهى بالتعادل 2-2 على استاد المقاولون العرب في الجولة 12 من الدوري. سيراميكا تقدم بهدفين عن طريق جراديشار، وأشرف بن شرقي قلّص الفارق في الدقيقة 52 وعدّل النتيجة في الدقيقة 70. الفريقين أخدوا نقطة لكل واحد. النتيجة من القاهرة 24 ومباشر بلس، وأهداف بن شرقي من مباشر بلس والشرق رياضة.",
+          "en": "The match finished 2-2 at Arab Contractors Stadium in round 12 of the league. Ceramica led through a Gradishar double, and Ashraf Ben Sharqi pulled one back in the 52nd minute and equalised in the 70th. Each side took a point. Result from Cairo24 and Mubasher Plus; Ben Sharqi's goals from Mubasher Plus and Asharq Sports."
+        }
+      },
+      {
+        "date": {
           "ar": "24 ديسمبر 2026، 7:35 م",
           "en": "24 December 2026, 7:35 PM"
         },
@@ -1275,20 +1289,20 @@
     ],
     "nextMatch": {
       "home": {
-        "ar": "سيراميكا كليوباترا",
-        "en": "Ceramica Cleopatra"
-      },
-      "away": {
         "ar": "الأهلي",
         "en": "Al Ahly"
       },
+      "away": {
+        "ar": "الاتحاد السكندري",
+        "en": "Ittihad of Alexandria"
+      },
       "when": {
-        "ar": "الخميس 24 ديسمبر 2026، 8 مساءً بتوقيت القاهرة",
-        "en": "Thursday 24 December 2026, 8 pm Cairo time"
+        "ar": "الاثنين 28 ديسمبر 2026، 8 مساءً بتوقيت القاهرة",
+        "en": "Monday 28 December 2026, 8 pm Cairo time"
       },
       "detail": {
-        "ar": "الجولة 12 من الدوري المصري الممتاز، على ستاد المقاولون العرب",
-        "en": "Egyptian Premier League round 12, at Arab Contractors Stadium"
+        "ar": "الجولة 13 من الدوري المصري الممتاز، على استاد السلام",
+        "en": "Egyptian Premier League round 13, at Al Salam Stadium"
       }
     },
     "pollOptions": [
@@ -1318,6 +1332,25 @@
       "en": "Who is the greatest Al Ahly player?"
     },
     "recentResults": [
+      {
+        "date": {
+          "ar": "24 ديسمبر",
+          "en": "24 Dec"
+        },
+        "home": {
+          "ar": "سيراميكا كليوباترا",
+          "en": "Ceramica Cleopatra"
+        },
+        "away": {
+          "ar": "الأهلي",
+          "en": "Al Ahly"
+        },
+        "score": "2-2",
+        "comp": {
+          "ar": "الدوري",
+          "en": "League"
+        }
+      },
       {
         "date": {
           "ar": "20 ديسمبر",
@@ -1351,25 +1384,6 @@
           "en": "Petrol Asyut"
         },
         "score": "4-1",
-        "comp": {
-          "ar": "الدوري",
-          "en": "League"
-        }
-      },
-      {
-        "date": {
-          "ar": "10 ديسمبر",
-          "en": "10 Dec"
-        },
-        "home": {
-          "ar": "غزل المحلة",
-          "en": "Ghazl El Mahalla"
-        },
-        "away": {
-          "ar": "الأهلي",
-          "en": "Al Ahly"
-        },
-        "score": "1-2",
         "comp": {
           "ar": "الدوري",
           "en": "League"
