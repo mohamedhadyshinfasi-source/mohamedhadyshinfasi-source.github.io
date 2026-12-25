@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "25 ديسمبر 2026، 5:06 م",
+          "en": "25 December 2026, 5:06 PM"
+        },
+        "title": {
+          "ar": "إصابة محمد هاني.. إجهاد في العضلة الضامة",
+          "en": "Mohamed Hany out with a left adductor strain"
+        },
+        "body": {
+          "ar": "دكتور أحمد جاب الله، رئيس الجهاز الطبي، قال إن محمد هاني عنده إجهاد في العضلة الضامة اليسرى، وإنه عمل جلسة علاج طبيعي وجزء من التدريبات الاستشفائية على هامش مران النهاردة بعد العصر. الفريق بيستعد لماتش الاتحاد السكندري الاثنين في الجولة 13. الخبر من الموقع الرسمي للنادي الأهلي.",
+          "en": "Club doctor Ahmed Gaballah said Mohamed Hany has a strain in his left adductor muscle and did a physiotherapy session plus part of the recovery work during today's afternoon training. The team is preparing for Monday's round 13 match against Ittihad of Alexandria. Announced on Al Ahly's official site."
+        }
+      },
+      {
+        "date": {
           "ar": "25 ديسمبر 2026، 4:05 م",
           "en": "25 December 2026, 4:05 PM"
         },
