@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "25 ديسمبر 2026، 4:05 م",
+          "en": "25 December 2026, 4:05 PM"
+        },
+        "title": {
+          "ar": "الأهلي يفتح تحقيق في أحداث ماتش سيراميكا",
+          "en": "Al Ahly open an investigation into the Ceramica match incidents"
+        },
+        "body": {
+          "ar": "النادي قرر التحقيق في الأحداث اللي حصلت بعد ماتش سيراميكا كليوباترا اللي انتهى 2-2، وهيطبّق اللوائح على أي عنصر يثبت إنه غلط. التحقيق بيتناول المشادة بين محمد بسام حارس سيراميكا وياسر إبراهيم مدافع الأهلي اللي انتهت بطرد الاتنين، وأزمة المدرب العام ياسر رضوان. الخبر من في الجول والقاهرة 24 والقاهرة مباشر ويلا كورة.",
+          "en": "The club decided to investigate the events that followed the 2-2 draw with Ceramica Cleopatra and to apply its regulations to anyone found at fault. The investigation covers the clash between Ceramica goalkeeper Mohamed Bassam and Al Ahly defender Yasser Ibrahim that ended with both sent off, and the issue involving general coach Yasser Radwan. Reported by FilGoal, Cairo24, Cairo Mubasher and Yallakora."
+        }
+      },
+      {
+        "date": {
           "ar": "25 ديسمبر 2026، 9:05 ص",
           "en": "25 December 2026, 9:05 AM"
         },
