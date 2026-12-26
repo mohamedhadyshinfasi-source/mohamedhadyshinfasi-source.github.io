@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "26 ديسمبر 2026، 4:02 م",
+          "en": "26 December 2026, 4:02 PM"
+        },
+        "title": {
+          "ar": "الأهلي بيتجه للموافقة على السوبر في الدوحة",
+          "en": "Al Ahly leaning towards playing the Super Cup in Doha"
+        },
+        "body": {
+          "ar": "إدارة الأهلي بتتجه للموافقة على المشاركة في كأس السوبر المصري اللي هيتلعب في الدوحة آخر يناير، والمشاركة هتكون بصفته حامل لقب النسخة الماضية. القرار النهائي لسه مربوط بحسم المستحقات المالية. الخبر من البلد والأهرام.",
+          "en": "Al Ahly's board is leaning towards accepting participation in the Egyptian Super Cup, to be held in Doha at the end of January, with the club taking part as the reigning champion. A final decision is still tied to settling the financial details. Reported by El Balad and Al Ahram."
+        }
+      },
+      {
+        "date": {
           "ar": "26 ديسمبر 2026، 11:16 ص",
           "en": "26 December 2026, 11:16 AM"
         },
