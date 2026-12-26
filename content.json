@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "26 ديسمبر 2026، 10:46 م",
+          "en": "26 December 2026, 10:46 PM"
+        },
+        "title": {
+          "ar": "تقارير: اتفاق على تجديد بن شرقي موسمين",
+          "en": "Reports: agreement on a two-season Ben Sharqi renewal"
+        },
+        "body": {
+          "ar": "تقارير قالت إن إدارة الأهلي وصلت لاتفاق مع أشرف بن شرقي على تجديد عقده موسمين إضافيين بعد الاتفاق على التفاصيل المالية، وإن الإعلان الرسمي متوقع خلال أيام. لسه مفيش إعلان رسمي من النادي. الخبر من البلد والقاهرة مباشر وتفصلة.",
+          "en": "Reports said Al Ahly's board reached an agreement with Ashraf Ben Sharqi on a two-season contract extension after settling the financial details, with an official announcement expected within days. The club has not announced anything officially yet. Reported by El Balad, Cairo Mubasher and Tafsela."
+        }
+      },
+      {
+        "date": {
           "ar": "26 ديسمبر 2026، 7:02 م",
           "en": "26 December 2026, 7:02 PM"
         },
