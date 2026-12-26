@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "26 ديسمبر 2026، 11:16 ص",
+          "en": "26 December 2026, 11:16 AM"
+        },
+        "title": {
+          "ar": "عمر الساعي موقوف.. ومحمد هاني بره ماتش الاتحاد",
+          "en": "Omar El Saai suspended, Mohamed Hany out for Ittihad"
+        },
+        "body": {
+          "ar": "الأهلي هيلعب الاتحاد السكندري الاثنين في الجولة 13 على استاد السلام من غير عمر الساعي، بعد ما اتحسبتله 3 إنذارات في الدوري، وكمان محمد هاني اللي عنده إجهاد في العضلة الضامة اليسرى. الخبر من الوطن سبورت ووعي والقاهرة 24، وإصابة هاني من الموقع الرسمي للنادي.",
+          "en": "Al Ahly will face Ittihad of Alexandria on Monday in round 13 at Al Salam Stadium without Omar El Saai, suspended after collecting three yellow cards in the league, and without Mohamed Hany, who has a left adductor strain. Reported by Watan Sport, Waey and Cairo24; Hany's injury from the club's official site."
+        }
+      },
+      {
+        "date": {
           "ar": "25 ديسمبر 2026، 5:06 م",
           "en": "25 December 2026, 5:06 PM"
         },
