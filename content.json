@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "26 ديسمبر 2026، 11:12 م",
+          "en": "26 December 2026, 11:12 PM"
+        },
+        "title": {
+          "ar": "رسميًا.. الأهلي ينفي التفاوض مع التعاون على إمام عاشور",
+          "en": "Official: Al Ahly deny talks with Al Taawoun over Emam Ashour"
+        },
+        "body": {
+          "ar": "بيان من النادي على صفحته الرسمية قال إنه لا يوجد أي تفاوض حاليًا مع نادي التعاون السعودي بشأن إمام عاشور، وإن مبدأ الإعارة مرفوض، وإن الملف اتقفل تمامًا، وإن اللاعب بيتمرن مع زمايله استعدادًا للمباريات الجاية. البيان جه ردًا على تقارير سعودية عن موافقة مبدئية على الإعارة. الخبر من اليوم السابع والمصري اليوم وFilGoal.",
+          "en": "A club statement on its official page said there are no current talks with Saudi side Al Taawoun over Emam Ashour, that a loan is rejected outright, that the file is closed, and that the player is training with his team-mates for the coming matches. The statement answered Saudi reports of an initial agreement to loan him out. Reported by Youm7, Almasry Alyoum and FilGoal."
+        }
+      },
+      {
+        "date": {
           "ar": "26 ديسمبر 2026، 10:46 م",
           "en": "26 December 2026, 10:46 PM"
         },
