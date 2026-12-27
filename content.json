@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "27 ديسمبر 2026، 7:36 م",
+          "en": "27 December 2026, 7:36 PM"
+        },
+        "title": {
+          "ar": "قمصان يعلن قائمة الأهلي لمباراة الاتحاد.. عودة إمام عاشور",
+          "en": "Komsan names Al Ahly squad for Ittihad, Emam Ashour back"
+        },
+        "body": {
+          "ar": "أعلن سامي قمصان قائمة اللاعبين اللي دخلوا معسكر الفريق مساء النهارده استعدادًا لمباراة الاتحاد السكندري بكرة في الجولة 13. حراسة المرمى: محمد الشناوي، مصطفى شوبير، حمزة علاء. الدفاع: ياسين مرعي، أشرف داري، أحمد عيد، هادي رياض، كريم الدبيس، توفيق محمد توفيق، أحمد نبيل كوكا. الوسط: أكرم توفيق، مروان عطية، حسين الشحات، عمر معوض، محمد مجدي أفشة، علي محمود، إمام عاشور، أحمد سيد زيزو، محمود صلاح. الهجوم: أشرف بن شرقي، طاهر محمد طاهر، سفيان بنجديدة، أقطاي عبد الله. رجوع إمام عاشور بعد استبعاده من ماتش سيراميكا، وغياب ياسر إبراهيم ومحمد هاني وعمر الساعي. الخبر من الموقع الرسمي للنادي واليوم السابع وماسبيرو.",
+          "en": "Samy Komsan named the squad that entered the team camp on Sunday night ahead of Monday's round-13 match against Ittihad of Alexandria. Goalkeepers: Mohamed El Shenawy, Mostafa Shobeir, Hamza Alaa. Defence: Yassin Marei, Achraf Dari, Ahmed Eid, Hady Riad, Karim El Debes, Tawfik Mohamed Tawfik, Ahmed Nabil Kouka. Midfield: Akram Tawfik, Marwan Attia, Hussein El Shahat, Omar Moawad, Mohamed Magdy Afsha, Ali Mahmoud, Emam Ashour, Ahmed Sayed Zizo, Mahmoud Salah. Forwards: Ashraf Ben Sharqi, Taher Mohamed Taher, Soufiane Bengeida, Oqtay Abdallah. Emam Ashour returns after being left out against Ceramica, while Yasser Ibrahim, Mohamed Hany and Omar El Saai are absent. From the club's official website, Youm7 and Maspero."
+        }
+      },
+      {
+        "date": {
           "ar": "27 ديسمبر 2026، 5:33 م",
           "en": "27 December 2026, 5:33 PM"
         },
