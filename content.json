@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "27 ديسمبر 2026، 4:15 م",
+          "en": "27 December 2026, 4:15 PM"
+        },
+        "title": {
+          "ar": "الجارحي رئيسًا لبعثة الأهلي في المغرب",
+          "en": "El Gharhy to head Al Ahly's delegation in Morocco"
+        },
+        "body": {
+          "ar": "مجلس إدارة النادي كلّف النائب محمد الجارحي، عضو المجلس، برئاسة بعثة الفريق الأول المتجهة إلى المغرب يوم 6 يناير المقبل، استعدادًا لمواجهة الرجاء في الجولة الرابعة من دور المجموعات ببطولة كأس الكونفدرالية. الخبر من الموقع الرسمي للنادي.",
+          "en": "The board tasked board member Mohamed El Gharhy with heading the first-team delegation travelling to Morocco on 6 January, ahead of the Raja match in round four of the Confederation Cup group stage. From the club's official website."
+        }
+      },
+      {
+        "date": {
           "ar": "27 ديسمبر 2026، 1:15 م",
           "en": "27 December 2026, 1:15 PM"
         },
