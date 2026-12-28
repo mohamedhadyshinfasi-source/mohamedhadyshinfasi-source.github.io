@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "28 ديسمبر 2026، 3:15 م",
+          "en": "28 December 2026, 3:15 PM"
+        },
+        "title": {
+          "ar": "محمد معروف حكمًا لمباراة الأهلي والاتحاد السكندري",
+          "en": "Mohamed Ma'rouf to referee Al Ahly against Ittihad"
+        },
+        "body": {
+          "ar": "لجنة الحكام الرئيسية باتحاد الكرة عيّنت محمد معروف لإدارة مباراة الأهلي والاتحاد السكندري، المقرر لها الثامنة مساءً النهارده الاثنين 28 ديسمبر على استاد السلام في الجولة 13 من الدوري الممتاز. الأهلي بيلعب من غير ياسر إبراهيم الموقوف 3 مباريات، ومحمد هاني المصاب في العضلة الضامة، وعمر الساعي الموقوف لمباراة. الخبر من الاتحاد المصري لكرة القدم ويلا كورة ويلا شووت.",
+          "en": "The Egyptian Football Association's referees committee appointed Mohamed Ma'rouf to referee Al Ahly against Ittihad of Alexandria, kicking off at 8 pm on Monday 28 December at Al Salam Stadium in round 13 of the Premier League. Al Ahly are without the suspended Yasser Ibrahim (three matches), the injured Mohamed Hany (adductor) and Omar El Saai (one-match ban). From the Egyptian Football Association, Yallakora and YSScores."
+        }
+      },
+      {
+        "date": {
           "ar": "27 ديسمبر 2026، 7:36 م",
           "en": "27 December 2026, 7:36 PM"
         },
