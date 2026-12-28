@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "28 ديسمبر 2026، 7:41 م",
+          "en": "28 December 2026, 7:41 PM"
+        },
+        "title": {
+          "ar": "الأهلي يفوز بجائزة النادي التاريخي في جلوب سوكر",
+          "en": "Al Ahly win Globe Soccer's historic club award"
+        },
+        "body": {
+          "ar": "الأهلي توج بجائزة النادي التاريخي المفضل لدى الجماهير في النسخة 17 من حفل جلوب سوكر اللي أقيم في دبي مساء اليوم، بعد تصويت الجماهير اللي تفوق فيه على أندية كبيرة زي ريال مدريد وبرشلونة وبايرن ميونخ ومانشستر يونايتد وليفربول وميلان. FilGoal قال إن الأهلي حصل على 28.7% من الأصوات. الخبر من الموقع الرسمي للنادي وFilGoal وسكاي نيوز عربية واليوم السابع.",
+          "en": "Al Ahly won the fans' favourite historic club award at the 17th Globe Soccer ceremony in Dubai on Monday night, topping a fan vote that included Real Madrid, Barcelona, Bayern Munich, Manchester United, Liverpool and Milan. FilGoal reported Al Ahly took 28.7% of the vote. From the club's official website, FilGoal, Sky News Arabia and Youm7."
+        }
+      },
+      {
+        "date": {
           "ar": "28 ديسمبر 2026، 7:02 م",
           "en": "28 December 2026, 7:02 PM"
         },
