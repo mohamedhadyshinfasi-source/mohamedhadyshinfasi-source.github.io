@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "28 ديسمبر 2026، 10:49 م",
+          "en": "28 December 2026, 10:49 PM"
+        },
+        "title": {
+          "ar": "قمصان: أشكر اللاعبين.. ولسه بنطور في الأداء",
+          "en": "Komsan: thanks to the players, we are still improving"
+        },
+        "body": {
+          "ar": "سامي قمصان قال في المؤتمر الصحفي بعد ماتش الاتحاد إنه بيشكر اللاعبين والجهاز الفني على المجهود والنتيجة، وإن أداء الفريق النهارده كان مميز وإن الأهلي سجل 20 هدف بمعدل قريب من 3 أهداف في المباراة الواحدة، وإن الأداء الدفاعي اتحسن، وإنهم لسه بيسعوا لتطوير الفريق أكتر في الفترة الجاية. الخبر من الموقع الرسمي للنادي واليوم السابع والوطن سبورت.",
+          "en": "Samy Komsan said at the post-match press conference that he thanks the players and staff for the effort and the result, that the team's performance was strong, that Al Ahly have scored 20 goals at close to three per game, that the defensive side has improved, and that they are still working to develop the team further. From the club's official website, Youm7 and El Watan Sport."
+        }
+      },
+      {
+        "date": {
           "ar": "28 ديسمبر 2026، 10:43 م",
           "en": "28 December 2026, 10:43 PM"
         },
