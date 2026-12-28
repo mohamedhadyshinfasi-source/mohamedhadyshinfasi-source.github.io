@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "28 ديسمبر 2026، 10:00 م",
+          "en": "28 December 2026, 10:00 PM"
+        },
+        "title": {
+          "ar": "الأهلي يكتسح الاتحاد السكندري 3-0.. زيزو بهدفين وهادي رياض",
+          "en": "Al Ahly beat Ittihad of Alexandria 3-0, Zizo scores twice"
+        },
+        "body": {
+          "ar": "الأهلي فاز على الاتحاد السكندري 3-0 على استاد السلام في الجولة 13 من الدوري الممتاز. زيزو سجل الأول من ركلة جزاء في الوقت بدل الضائع من الشوط الأول (45+2)، وأضاف الثاني في الدقيقة 55 بعد تمريرة من بن شرقي، وهادي رياض سجل الثالث برأسية في الدقيقة 85. الفوز رفع رصيد الأهلي لـ30 نقطة في المركز التاني، وبيراميدز المتصدر عنده 37 نقطة. الخبر من الموقع الرسمي للنادي ويلا كورة وبطولات وإرم نيوز.",
+          "en": "Al Ahly beat Ittihad of Alexandria 3-0 at Al Salam Stadium in round 13 of the Premier League. Zizo scored the first from a penalty in first-half stoppage time (45+2), added the second on 55 minutes from a Ben Sharqi pass, and Hady Riad headed the third on 85. The win takes Al Ahly to 30 points in second place, with leaders Pyramids on 37. From the club's official website, Yallakora, Btolat and Erem News."
+        }
+      },
+      {
+        "date": {
           "ar": "28 ديسمبر 2026، 7:41 م",
           "en": "28 December 2026, 7:41 PM"
         },
@@ -1531,16 +1545,16 @@
         "en": "Al Ahly"
       },
       "away": {
-        "ar": "الاتحاد السكندري",
-        "en": "Ittihad of Alexandria"
+        "ar": "السويس بتروجت",
+        "en": "Suez Petrojet"
       },
       "when": {
-        "ar": "الاثنين 28 ديسمبر 2026، 8 مساءً بتوقيت القاهرة",
-        "en": "Monday 28 December 2026, 8 pm Cairo time"
+        "ar": "الجمعة 1 يناير 2027، 5 مساءً بتوقيت القاهرة",
+        "en": "Friday 1 January 2027, 5 pm Cairo time"
       },
       "detail": {
-        "ar": "الجولة 13 من الدوري المصري الممتاز، على استاد السلام",
-        "en": "Egyptian Premier League round 13, at Al Salam Stadium"
+        "ar": "دور الـ16 من كأس مصر، على استاد السلام",
+        "en": "Egypt Cup round of 16, at Al Salam Stadium"
       }
     },
     "pollOptions": [
@@ -1570,6 +1584,25 @@
       "en": "Who is the greatest Al Ahly player?"
     },
     "recentResults": [
+      {
+        "date": {
+          "ar": "28 ديسمبر",
+          "en": "28 Dec"
+        },
+        "home": {
+          "ar": "الأهلي",
+          "en": "Al Ahly"
+        },
+        "away": {
+          "ar": "الاتحاد السكندري",
+          "en": "Ittihad of Alexandria"
+        },
+        "score": "3-0",
+        "comp": {
+          "ar": "الدوري",
+          "en": "League"
+        }
+      },
       {
         "date": {
           "ar": "24 ديسمبر",
