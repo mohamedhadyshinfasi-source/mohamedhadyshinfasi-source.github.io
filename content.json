@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "28 ديسمبر 2026، 7:02 م",
+          "en": "28 December 2026, 7:02 PM"
+        },
+        "title": {
+          "ar": "تشكيل الأهلي لمباراة الاتحاد.. عودة إمام عاشور وزيزو",
+          "en": "Al Ahly line-up against Ittihad: Emam Ashour and Zizo return"
+        },
+        "body": {
+          "ar": "أعلن سامي قمصان تشكيل الأهلي لمباراة الاتحاد السكندري الليلة في الجولة 13: مصطفى شوبير في حراسة المرمى، وأمامه توفيق محمد وهادي رياض وأشرف داري وأحمد عيد في الدفاع، وأكرم توفيق ومروان عطية وإمام عاشور في الوسط، ومحمود صلاح وأشرف بن شرقي وأحمد سيد زيزو في الهجوم. رجوع إمام عاشور وزيزو بعد غيابهم عن ماتش سيراميكا، وأحمد عيد ظهير أيمن مكان محمد هاني المصاب، وهادي رياض مكان ياسر إبراهيم الموقوف. الخبر من مبتدا والشرق رياضة وكل الكورة.",
+          "en": "Samy Komsan announced Al Ahly's line-up for tonight's round-13 match against Ittihad of Alexandria: Mostafa Shobeir in goal; Tawfik Mohamed, Hady Riad, Achraf Dari and Ahmed Eid in defence; Akram Tawfik, Marwan Attia and Emam Ashour in midfield; Mahmoud Salah, Ashraf Ben Sharqi and Ahmed Sayed Zizo up front. Emam Ashour and Zizo return after missing the Ceramica match, Ahmed Eid fills in at right-back for the injured Mohamed Hany, and Hady Riad replaces the suspended Yasser Ibrahim. Reported by Mobtada, Asharq Sports and Kolelkoora."
+        }
+      },
+      {
+        "date": {
           "ar": "28 ديسمبر 2026، 3:15 م",
           "en": "28 December 2026, 3:15 PM"
         },
