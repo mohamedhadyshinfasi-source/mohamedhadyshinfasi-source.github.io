@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "30 ديسمبر 2026، 9:05 ص",
+          "en": "30 December 2026, 9:05 AM"
+        },
+        "title": {
+          "ar": "ياسر إبراهيم وعمر الساعي يعودان لقائمة الأهلي أمام بتروجت",
+          "en": "Yasser Ibrahim and Omar El Saai return for Al Ahly against Petrojet"
+        },
+        "body": {
+          "ar": "الأهلي بيستعيد ياسر إبراهيم وعمر الساعي في ماتش بتروجت، الجمعة 5 مساءً على استاد السلام في دور الـ16 لكأس مصر، بعد ما غابوا عن ماتش الاتحاد السكندري الأخير بسبب الإيقاف. ياسر إبراهيم كان موقوف 3 ماتشات في الدوري بعد الطرد في أحداث ماتش سيراميكا، وعمر الساعي غاب بسبب تراكم الإنذارات. الخبر من اليوم السابع.",
+          "en": "Al Ahly get Yasser Ibrahim and Omar El Saai back for the Petrojet match on Friday at 5 pm at Al Salam Stadium in the Egypt Cup round of 16, after both missed the last league game against Ittihad of Alexandria through suspension. Yasser Ibrahim was serving a three-match league ban after his red card in the Ceramica game, and Omar El Saai was out on accumulated yellow cards. From Youm7."
+        }
+      },
+      {
+        "date": {
           "ar": "28 ديسمبر 2026، 10:49 م",
           "en": "28 December 2026, 10:49 PM"
         },
