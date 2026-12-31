@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "31 ديسمبر 2026، 11:45 م",
+          "en": "31 December 2026, 11:45 PM"
+        },
+        "title": {
+          "ar": "محمد عبد الناصر: حققت حلم عمري بالانضمام للأهلي",
+          "en": "Mohamed Abdel Nasser: joining Al Ahly is a lifelong dream come true"
+        },
+        "body": {
+          "ar": "محمد عبد الناصر، أول صفقات الأهلي الشتوية، قال في أول تصريحات لموقع النادي إن ارتداء القميص الأحمر كان حلم عمره، وإنه سجد لله شكرًا أول ما وكيله بلّغه برغبة الأهلي في ضمه. وأضاف إن مشواره بدأ في اختبارات المقاولون العرب بدعم والده، وإن أول مشاركة له مع الفريق الأول كانت أمام الإسماعيلي. وأكد إنه كان قريب من تجربة احتراف مع ريال بيتيس لكنها مكتملتش، وإن انتقاله للأهلي أفضل تعويض. الخبر من الموقع الرسمي للنادي والقاهرة 24.",
+          "en": "Mohamed Abdel Nasser, Al Ahly's first winter signing, told the club's website that wearing the red shirt was a lifelong dream and that he prostrated in thanks when his agent told him of the club's interest. He said his career began in El Mokawloon trials with his father's support and that his first-team debut came against Ismaily. He confirmed a move to Real Betis had been close but never completed, and called joining Al Ahly the better outcome. From the club's official site and Cairo24."
+        }
+      },
+      {
+        "date": {
           "ar": "31 ديسمبر 2026، 10:15 م",
           "en": "31 December 2026, 10:15 PM"
         },
