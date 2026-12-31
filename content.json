@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "31 ديسمبر 2026، 5:20 م",
+          "en": "31 December 2026, 5:20 PM"
+        },
+        "title": {
+          "ar": "الأهلي يعلن رسميًا ضم محمد عبد الناصر من المقاولون العرب",
+          "en": "Al Ahly announce signing of Mohamed Abdel Nasser from El Mokawloon"
+        },
+        "body": {
+          "ar": "الأهلي أعلن رسميًا التعاقد مع محمد عبد الناصر قادمًا من المقاولون العرب، والحساب الرسمي للنادي نشر صورة اللاعب وكتب عليها: «نسر جديد في الجزيرة.. محمد عبد الناصر أهلاوي». الصفقة هي أول تعاقدات الأهلي في الميركاتو الشتوي. الخبر من الحساب الرسمي للنادي ويلا كورة وفيتو.",
+          "en": "Al Ahly confirmed the signing of Mohamed Abdel Nasser from El Mokawloon. The club's official account posted his picture with the line \"a new eagle in Gezira, Mohamed Abdel Nasser is Ahly.\" It is Al Ahly's first winter signing. From the club's official account, Yallakora and Vetogate."
+        }
+      },
+      {
+        "date": {
           "ar": "31 ديسمبر 2026، 1:05 م",
           "en": "31 December 2026, 1:05 PM"
         },
