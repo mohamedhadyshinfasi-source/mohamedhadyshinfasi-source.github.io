@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "31 ديسمبر 2026، 10:15 م",
+          "en": "31 December 2026, 10:15 PM"
+        },
+        "title": {
+          "ar": "طارق مجدي حكمًا لمباراة الأهلي وبتروجت في كأس مصر",
+          "en": "Tarek Magdy to referee Al Ahly against Petrojet in the Egypt Cup"
+        },
+        "body": {
+          "ar": "لجنة الحكام الرئيسية بالاتحاد المصري لكرة القدم أعلنت طاقم تحكيم مباراة الأهلي ومنتخب السويس بتروجت، الجمعة 5 مساءً على ملعب السلام في ختام دور الـ16 لكأس مصر. طارق مجدي حكمًا للساحة، ويعاونه محمود أبوالرجال وأحمد زيدان، ومحمد عبد العليم حكمًا رابعًا، وفي غرفة الفيديو حسام عزب حجاج وإبراهيم محجوب. الخبر من اليوم السابع وفي الجول.",
+          "en": "The Egyptian Football Association's referees committee named the officials for Al Ahly's Egypt Cup round-of-16 tie against Suez Petrojet, Friday at 5 pm at Al Salam Stadium. Tarek Magdy is the referee, assisted by Mahmoud Abou El Regal and Ahmed Zeidan, with Mohamed Abdel Aleem as fourth official and Hossam Azab Hagag and Ibrahim Mahgoub on VAR. From Youm7 and FilGoal."
+        }
+      },
+      {
+        "date": {
           "ar": "31 ديسمبر 2026، 8:35 م",
           "en": "31 December 2026, 8:35 PM"
         },
