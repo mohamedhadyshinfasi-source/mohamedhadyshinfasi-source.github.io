@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "31 ديسمبر 2026، 8:00 م",
+          "en": "31 December 2026, 8:00 PM"
+        },
+        "title": {
+          "ar": "قمصان يعلن قائمة الأهلي لمباراة بتروجت.. عودة الساعي وياسر إبراهيم",
+          "en": "Komsan names Al Ahly squad for Petrojet cup tie, El Saai and Yasser Ibrahim return"
+        },
+        "body": {
+          "ar": "سامي قمصان أعلن قائمة الأهلي الرسمية لمباراة منتخب السويس بتروجت في دور الـ16 لكأس مصر، والمباراة الجمعة في الخامسة مساءً على ملعب السلام. القائمة شهدت عودة عمر الساعي وياسر إبراهيم بعد استبعادهما من مباراة الاتحاد السكندري للإيقاف، واستمرار إمام عاشور. حراسة المرمى: محمد الشناوي ومصطفى شوبير وحمزة علاء. الدفاع: توفيق محمد وكريم الدبيس وأشرف داري وهادي رياض وياسر إبراهيم وأحمد عيد. الوسط: أحمد نبيل كوكا وأكرم توفيق ومروان عطية وعمر الساعي وعلي محمود وإمام عاشور وأحمد سيد زيزو وطاهر محمد طاهر وحسين الشحات وعمر سيد معوض. الهجوم: أشرف بنشرقي وسفيان بنجديدة. والفائز يلتقي المقاولون العرب في ربع النهائي. الخبر من الموقع الرسمي للنادي ويلا كورة.",
+          "en": "Sami Komsan announced Al Ahly's official squad for the Egypt Cup round-of-16 tie against Suez Petrojet, Friday at 5 pm at Al Salam Stadium. Omar El Saai and Yasser Ibrahim return after suspensions kept them out of the Ittihad Alexandria match, and Emam Ashour is included. Goalkeepers: Mohamed El Shenawy, Mostafa Shoubir, Hamza Alaa. Defence: Tawfiq Mohamed, Karim El Debes, Achraf Dari, Hady Riad, Yasser Ibrahim, Ahmed Eid. Midfield: Ahmed Nabil Koka, Akram Tawfiq, Marwan Attia, Omar El Saai, Ali Mahmoud, Emam Ashour, Ahmed Sayed Zizo, Taher Mohamed Taher, Hussein El Shahat, Omar Said Moawad. Attack: Achraf Bencharki, Soufiane Benjdida. The winner meets El Mokawloon in the quarter-final. From the club's official site and Yallakora."
+        }
+      },
+      {
+        "date": {
           "ar": "31 ديسمبر 2026، 5:20 م",
           "en": "31 December 2026, 5:20 PM"
         },
