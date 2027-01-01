@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "1 يناير 2027، 8:45 م",
+          "en": "1 January 2027, 8:45 PM"
+        },
+        "title": {
+          "ar": "بنجديدة: سعيد بالتأهل.. وقمصان كان بيقولي هتسجل",
+          "en": "Benjdida: happy with the win, Komsan kept telling me I would score"
+        },
+        "body": {
+          "ar": "سفيان بنجديدة، صاحب الهدف الثاني في مرمى السويس بتروجت، قال لقناة الأهلي إنه سعيد بالتأهل لربع نهائي كأس مصر وإن كل اللاعبين سعداء. وأضاف إن سامي قمصان بيشجعه دائمًا ويقوله إنه هيسجل، وإن ده حصل في نهاية الماتش. هدفه جاء برأسية من عرضية حسين الشحات. الخبر من الموقع الرسمي للنادي ويلا كورة.",
+          "en": "Soufiane Benjdida, scorer of Al Ahly's second goal against Suez Petrojet, told Al Ahly's channel he was happy with the quarter-final qualification and that all the players were too. He said Sami Komsan keeps encouraging him and telling him he will score, which happened late in the match. His goal was a header from a Hussein El Shahat cross. From the club's official site and Yallakora."
+        }
+      },
+      {
+        "date": {
           "ar": "1 يناير 2027، 8:30 م",
           "en": "1 January 2027, 8:30 PM"
         },
