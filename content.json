@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "1 يناير 2027، 4:15 م",
+          "en": "1 January 2027, 4:15 PM"
+        },
+        "title": {
+          "ar": "تشكيل الأهلي أمام بتروجت.. الشناوي أساسي وبن شرقي في الهجوم",
+          "en": "Al Ahly lineup against Petrojet: El Shenawy starts, Bencharki leads the attack"
+        },
+        "body": {
+          "ar": "سامي قمصان أعلن تشكيل الأهلي لمباراة منتخب السويس بتروجت في دور الـ16 لكأس مصر، الخامسة مساءً على استاد السلام. حراسة المرمى: محمد الشناوي. الدفاع: أحمد عيد وهادي رياض وياسر إبراهيم وتوفيق محمد. الوسط: مروان عطية وأحمد نبيل كوكا وإمام عاشور وطاهر محمد وأحمد سيد زيزو. الهجوم: أشرف بن شرقي. دكة البدلاء: أشرف داري وسفيان بنجديدة وكريم الدبيس وأكرم توفيق وحسين الشحات وعمر الساعي وعمر معوض وعلي محمود وحمزة علاء. الخبر من الموقع الرسمي للنادي وبطولات وتليجراف مصر.",
+          "en": "Sami Komsan named Al Ahly's lineup for the Egypt Cup round-of-16 tie against Suez Petrojet, 5 pm at Al Salam Stadium. Goalkeeper: Mohamed El Shenawy. Defence: Ahmed Eid, Hady Riad, Yasser Ibrahim, Tawfiq Mohamed. Midfield: Marwan Attia, Ahmed Nabil Koka, Emam Ashour, Taher Mohamed, Ahmed Sayed Zizo. Attack: Achraf Bencharki. Bench: Achraf Dari, Soufiane Benjdida, Karim El Debes, Akram Tawfiq, Hussein El Shahat, Omar El Saai, Omar Moawad, Ali Mahmoud, Hamza Alaa. From the club's official site, Btolat and Egypt Telegraph."
+        }
+      },
+      {
+        "date": {
           "ar": "31 ديسمبر 2026، 11:45 م",
           "en": "31 December 2026, 11:45 PM"
         },
