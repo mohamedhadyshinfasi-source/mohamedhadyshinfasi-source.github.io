@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "1 يناير 2027، 8:30 م",
+          "en": "1 January 2027, 8:30 PM"
+        },
+        "title": {
+          "ar": "قمصان: حققنا هدفنا بالتأهل لربع النهائي.. وضغط المباريات تحدي كبير",
+          "en": "Komsan: we achieved our goal of reaching the quarter-final, fixture congestion is a big challenge"
+        },
+        "body": {
+          "ar": "سامي قمصان قال في المؤتمر الصحفي بعد الفوز على السويس بتروجت 2-0 والتأهل لربع نهائي كأس مصر إن الفوز مكانش سهل، وإنه بيشكر لاعيبة بتروجت على مجهودهم الدفاعي. وأضاف إن الأهلي خاض 8 مباريات في شهر واحد في بطولات مختلفة، وإن المنافسين بياخدوا فترات راحة أطول. وأكد إن الأهلي كان صاحب الفرص الأكبر لكن الأداء مكانش في أفضل مستوياته. وعن غياب أفشة قال إن الاختيارات الفنية بتعتمد على مستوى اللاعبين في التدريبات، وإن أفشة لاعب مهم للفريق. الخبر من الموقع الرسمي للنادي والقاهرة 24.",
+          "en": "After the 2-0 win over Suez Petrojet that put Al Ahly in the Egypt Cup quarter-final, Sami Komsan told the post-match press conference the win was not easy and thanked Petrojet's players for their defensive effort. He said Al Ahly have played eight matches in a month across different competitions while opponents get longer rest, and that Al Ahly had the better chances although the performance was not at its best. On Afsha's absence he said selection depends on training levels and that Afsha is an important player for the team. From the club's official site and Cairo24."
+        }
+      },
+      {
+        "date": {
           "ar": "1 يناير 2027، 8:05 م",
           "en": "1 January 2027, 8:05 PM"
         },
