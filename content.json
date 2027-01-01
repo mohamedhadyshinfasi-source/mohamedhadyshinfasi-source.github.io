@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "1 يناير 2027، 10:45 م",
+          "en": "1 January 2027, 10:45 PM"
+        },
+        "title": {
+          "ar": "الأهلي: توفيق محمد تعرض لكدمة في الركبة ويخضع لفحوصات",
+          "en": "Al Ahly: Tawfiq Mohamed has a knee bruise and is undergoing tests"
+        },
+        "body": {
+          "ar": "أحمد جاب الله طبيب الأهلي قال عبر الموقع الرسمي للنادي إن توفيق محمد تعرض لكدمة في الركبة خلال مباراة السويس بتروجت، وإنه بيخضع لفحوصات طبية للاطمئنان على حالته. توفيق خرج في الدقيقة 69 بعد التحام مع أحد لاعبي بتروجت في الدقيقة 67، ودخل كريم الدبيس بدلًا منه. الخبر من الموقع الرسمي للنادي وفي الجول وبطولات.",
+          "en": "Al Ahly doctor Ahmed Gaballah said on the club's official website that Tawfiq Mohamed has a knee bruise from the Suez Petrojet match and is undergoing medical tests. Tawfiq went off in the 69th minute after a collision with a Petrojet player in the 67th, with Karim El Debes replacing him. From the club's official site, FilGoal and Btolat."
+        }
+      },
+      {
+        "date": {
           "ar": "1 يناير 2027، 8:45 م",
           "en": "1 January 2027, 8:45 PM"
         },
@@ -973,8 +987,8 @@
           "en": "Al Ahly beat Suez Petrojet 2-0 after extra time to reach the Egypt Cup quarter-final"
         },
         "body": {
-          "ar": "الأهلي فاز على منتخب السويس بتروجت 2-0 في دور الـ16 لكأس مصر على استاد السلام، بعد ما انتهى الوقت الأصلي بالتعادل السلبي ولجأ الفريقان للأشواط الإضافية. حسين الشحات سجل الهدف الأول من ركلة جزاء احتسبها الحكم بعد مراجعة الفار لشد في قميص أشرف بن شرقي، وسفيان بنجديدة سجل الهدف الثاني. الأهلي يلاقي المقاولون العرب في ربع النهائي. الخبر من يلا كورة وكورة بلس وفيتو.",
-          "en": "Al Ahly beat Suez Petrojet 2-0 in the Egypt Cup round of 16 at Al Salam Stadium after a goalless 90 minutes sent the tie to extra time. Hussein El Shahat scored the first from a penalty awarded after a VAR review for a shirt pull on Achraf Bencharki, and Soufiane Benjdida added the second. Al Ahly meet El Mokawloon in the quarter-final. From Yallakora, Kora Plus and Vetogate."
+          "ar": "الأهلي فاز على منتخب السويس بتروجت 2-0 في دور الـ16 لكأس مصر على استاد السلام، بعد ما انتهى الوقت الأصلي بالتعادل السلبي ولجأ الفريقان للأشواط الإضافية. حسين الشحات سجل الهدف الأول في الدقيقة 115 من ركلة جزاء احتسبها الحكم بعد مراجعة الفار لشد في قميص أشرف بن شرقي، وسفيان بنجديدة سجل الهدف الثاني في الدقيقة 120+1 برأسية من عرضية الشحات. الأهلي يلاقي المقاولون العرب في ربع النهائي. الخبر من يلا كورة وكورة بلس وفيتو.",
+          "en": "Al Ahly beat Suez Petrojet 2-0 in the Egypt Cup round of 16 at Al Salam Stadium after a goalless 90 minutes sent the tie to extra time. Hussein El Shahat scored the first in the 115th minute from a penalty awarded after a VAR review for a shirt pull on Achraf Bencharki, and Soufiane Benjdida added the second in the 120th+1 with a header from an El Shahat cross. Al Ahly meet El Mokawloon in the quarter-final. From Yallakora, Kora Plus and Vetogate."
         }
       },
       {
