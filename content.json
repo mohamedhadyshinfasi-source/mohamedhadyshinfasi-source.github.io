@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "1 يناير 2027، 8:05 م",
+          "en": "1 January 2027, 8:05 PM"
+        },
+        "title": {
+          "ar": "الأهلي يهزم السويس بتروجت 2-0 بعد وقت إضافي ويتأهل لربع نهائي الكأس",
+          "en": "Al Ahly beat Suez Petrojet 2-0 after extra time to reach the Egypt Cup quarter-final"
+        },
+        "body": {
+          "ar": "الأهلي فاز على منتخب السويس بتروجت 2-0 في دور الـ16 لكأس مصر على استاد السلام، بعد ما انتهى الوقت الأصلي بالتعادل السلبي ولجأ الفريقان للأشواط الإضافية. حسين الشحات سجل الهدف الأول من ركلة جزاء احتسبها الحكم بعد مراجعة الفار لشد في قميص أشرف بن شرقي، وسفيان بنجديدة سجل الهدف الثاني. الأهلي يلاقي المقاولون العرب في ربع النهائي. الخبر من يلا كورة وكورة بلس وفيتو.",
+          "en": "Al Ahly beat Suez Petrojet 2-0 in the Egypt Cup round of 16 at Al Salam Stadium after a goalless 90 minutes sent the tie to extra time. Hussein El Shahat scored the first from a penalty awarded after a VAR review for a shirt pull on Achraf Bencharki, and Soufiane Benjdida added the second. Al Ahly meet El Mokawloon in the quarter-final. From Yallakora, Kora Plus and Vetogate."
+        }
+      },
+      {
+        "date": {
           "ar": "1 يناير 2027، 4:15 م",
           "en": "1 January 2027, 4:15 PM"
         },
@@ -1695,20 +1709,20 @@
     ],
     "nextMatch": {
       "home": {
+        "ar": "الجونة",
+        "en": "El Gouna"
+      },
+      "away": {
         "ar": "الأهلي",
         "en": "Al Ahly"
       },
-      "away": {
-        "ar": "السويس بتروجت",
-        "en": "Suez Petrojet"
-      },
       "when": {
-        "ar": "الجمعة 1 يناير 2027، 5 مساءً بتوقيت القاهرة",
-        "en": "Friday 1 January 2027, 5 pm Cairo time"
+        "ar": "الثلاثاء 5 يناير 2027، 5 مساءً بتوقيت القاهرة",
+        "en": "Tuesday 5 January 2027, 5 pm Cairo time"
       },
       "detail": {
-        "ar": "دور الـ16 من كأس مصر، على استاد السلام",
-        "en": "Egypt Cup round of 16, at Al Salam Stadium"
+        "ar": "الجولة 14 من الدوري المصري، على استاد خالد بشارة",
+        "en": "Egyptian Premier League round 14, at Khaled Bishara Stadium"
       }
     },
     "pollOptions": [
@@ -1738,6 +1752,25 @@
       "en": "Who is the greatest Al Ahly player?"
     },
     "recentResults": [
+      {
+        "date": {
+          "ar": "1 يناير",
+          "en": "1 Jan"
+        },
+        "home": {
+          "ar": "الأهلي",
+          "en": "Al Ahly"
+        },
+        "away": {
+          "ar": "السويس بتروجت",
+          "en": "Suez Petrojet"
+        },
+        "score": "2-0",
+        "comp": {
+          "ar": "كأس مصر",
+          "en": "Egypt Cup"
+        }
+      },
       {
         "date": {
           "ar": "28 ديسمبر",
