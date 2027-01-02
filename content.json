@@ -937,6 +937,20 @@
     "news": [
       {
         "date": {
+          "ar": "2 يناير 2027، 7:15 م",
+          "en": "2 January 2027, 7:15 PM"
+        },
+        "title": {
+          "ar": "الأهلي يستبعد قطع الرباط الصليبي لتوفيق محمد.. والرنين يحدد مدة الغياب",
+          "en": "Al Ahly rule out ACL tear for Tawfiq Mohamed, scan to set absence"
+        },
+        "body": {
+          "ar": "تشخيص الجهاز الطبي للأهلي بقيادة أحمد جاب الله استبعد إصابة توفيق محمد بقطع في الرباط الصليبي. وفي الجول ذكر إن الشكوك حول تورم عادي يحتاج أسبوع راحة وتأهيل، أو إصابة في الغضروف الخارجي للركبة تحتاج علاجًا لـ3 أسابيع، وإن أشعة الرنين اللي هيخضع لها هي اللي هتحدد مدة الغياب. والمصري اليوم ذكر إنه هيغيب عن مباراة الجونة. الخبر من في الجول والمصري اليوم.",
+          "en": "Al Ahly's medical staff under Ahmed Gaballah ruled out an ACL tear for Tawfiq Mohamed. FilGoal reported the possibilities are either ordinary swelling needing a week of rest and rehab, or a lateral meniscus injury needing about three weeks of treatment, with an MRI to determine the length of the absence. Al Masry Al Youm reported he will miss the El Gouna match. From FilGoal and Al Masry Al Youm."
+        }
+      },
+      {
+        "date": {
           "ar": "1 يناير 2027، 10:45 م",
           "en": "1 January 2027, 10:45 PM"
         },
